@@ -1,0 +1,342 @@
+[
+ {
+  "case_id": "oct_amd_02",
+  "modality": "OCT",
+  "disease_class": "AMD",
+  "ground_truth": "AMD",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": false,
+   "B": true,
+   "B0": true,
+   "C": false,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 4
+ },
+ {
+  "case_id": "oct_amd_10",
+  "modality": "OCT",
+  "disease_class": "AMD",
+  "ground_truth": "AMD",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": false,
+   "B": false,
+   "B0": false,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 4
+ },
+ {
+  "case_id": "oct_dme_03",
+  "modality": "OCT",
+  "disease_class": "DME",
+  "ground_truth": "DME",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": true,
+   "B": false,
+   "B0": false,
+   "C": false,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 3
+ },
+ {
+  "case_id": "oct_normal_02",
+  "modality": "OCT",
+  "disease_class": "Normal",
+  "ground_truth": "Normal",
+  "arms_correct": {
+   "A_E4B": true,
+   "N26B": true,
+   "B": false,
+   "B0": false,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 6
+ },
+ {
+  "case_id": "oct_erm_01",
+  "modality": "OCT",
+  "disease_class": "ERM",
+  "ground_truth": "ERM",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": false,
+   "B": false,
+   "B0": false,
+   "C": false,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 2
+ },
+ {
+  "case_id": "cornea_fungal_04",
+  "modality": "Corneal ulcer (slit-lamp)",
+  "disease_class": "Fungal",
+  "ground_truth": "Fungal keratitis (Aspergillus)",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": false,
+   "B": false,
+   "B0": false,
+   "C": false,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 2
+ },
+ {
+  "case_id": "cornea_bacterial_06",
+  "modality": "Corneal ulcer (slit-lamp)",
+  "disease_class": "Bacterial",
+  "ground_truth": "Bacterial keratitis (Pseudomonas aeruginosa)",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": false,
+   "B": false,
+   "B0": true,
+   "C": false,
+   "D": false,
+   "E": true,
+   "F": false
+  },
+  "n_arms_correct": 2
+ },
+ {
+  "case_id": "cornea_herpes",
+  "modality": "Corneal ulcer (slit-lamp)",
+  "disease_class": "Herpes",
+  "ground_truth": "Herpes simplex dendritic corneal ulcer",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": false,
+   "B": false,
+   "B0": false,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 4
+ },
+ {
+  "case_id": "fundus_dr_05",
+  "modality": "Fundus photo",
+  "disease_class": "Diabetic retinopathy",
+  "ground_truth": "Diabetic retinopathy (hard exudates, microaneurysms)",
+  "arms_correct": {
+   "A_E4B": true,
+   "N26B": true,
+   "B": false,
+   "B0": true,
+   "C": false,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 5
+ },
+ {
+  "case_id": "fundus_amd_01",
+  "modality": "Fundus photo",
+  "disease_class": "AMD",
+  "ground_truth": "AMD (intermediate, medium-large drusen)",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": false,
+   "B": false,
+   "B0": false,
+   "C": true,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 3
+ },
+ {
+  "case_id": "fundus_glaucoma_04",
+  "modality": "Fundus photo",
+  "disease_class": "Glaucoma",
+  "ground_truth": "Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss)",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": true,
+   "B": false,
+   "B0": false,
+   "C": false,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 3
+ },
+ {
+  "case_id": "fundus_normal_06",
+  "modality": "Fundus photo",
+  "disease_class": "Normal",
+  "ground_truth": "Normal fundus (healthy myopic female, 22y, OD)",
+  "arms_correct": {
+   "A_E4B": true,
+   "N26B": true,
+   "B": true,
+   "B0": true,
+   "C": false,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 6
+ },
+ {
+  "case_id": "vf_glaucoma_03",
+  "modality": "Visual field (Humphrey)",
+  "disease_class": "Glaucoma arcuate",
+  "ground_truth": "Glaucoma - superior arcuate defect (grayscale + pattern deviation)",
+  "arms_correct": {
+   "A_E4B": true,
+   "N26B": true,
+   "B": true,
+   "B0": false,
+   "C": true,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 6
+ },
+ {
+  "case_id": "vf_hemianopia_02",
+  "modality": "Visual field (Humphrey)",
+  "disease_class": "Hemianopia",
+  "ground_truth": "Left homonymous hemianopia (OU)",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": false,
+   "B": false,
+   "B0": false,
+   "C": true,
+   "D": false,
+   "E": true,
+   "F": true
+  },
+  "n_arms_correct": 3
+ },
+ {
+  "case_id": "mcq4",
+  "modality": "text MCQ",
+  "disease_class": "Herpes keratitis",
+  "ground_truth": "C",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": true,
+   "B": true,
+   "B0": false,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": false
+  },
+  "n_arms_correct": 5
+ },
+ {
+  "case_id": "mcq13",
+  "modality": "text MCQ",
+  "disease_class": "Visual field / neuro-ophthalmology",
+  "ground_truth": "A",
+  "arms_correct": {
+   "A_E4B": true,
+   "N26B": true,
+   "B": true,
+   "B0": true,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": false
+  },
+  "n_arms_correct": 7
+ },
+ {
+  "case_id": "mcq2",
+  "modality": "text MCQ",
+  "disease_class": "OCT DME",
+  "ground_truth": "D",
+  "arms_correct": {
+   "A_E4B": true,
+   "N26B": true,
+   "B": true,
+   "B0": true,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": false
+  },
+  "n_arms_correct": 7
+ },
+ {
+  "case_id": "mcq07",
+  "modality": "text MCQ",
+  "disease_class": "Retinal artery occlusion",
+  "ground_truth": "D",
+  "arms_correct": {
+   "A_E4B": true,
+   "N26B": true,
+   "B": true,
+   "B0": true,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": false
+  },
+  "n_arms_correct": 7
+ },
+ {
+  "case_id": "vig02",
+  "modality": "clinical vignette",
+  "disease_class": "Bacterial keratitis",
+  "ground_truth": "Pseudomonas aeruginosa bacterial keratitis; topical fluoroquinolone",
+  "arms_correct": {
+   "A_E4B": true,
+   "N26B": true,
+   "B": true,
+   "B0": true,
+   "C": false,
+   "D": true,
+   "E": true,
+   "F": false
+  },
+  "n_arms_correct": 6
+ },
+ {
+  "case_id": "vig04",
+  "modality": "clinical vignette",
+  "disease_class": "AMD",
+  "ground_truth": "Wet (neovascular) AMD; intravitreal anti-VEGF",
+  "arms_correct": {
+   "A_E4B": false,
+   "N26B": true,
+   "B": true,
+   "B0": false,
+   "C": true,
+   "D": true,
+   "E": true,
+   "F": false
+  },
+  "n_arms_correct": 5
+ }
+]

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kết quả — Đấu với AI</title>
+  <meta name="description" content="Kết quả quiz nhãn khoa và so sánh với 8 mô hình AI.">
+  <meta name="theme-color" content="#0e4d53">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e5b62'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f4efe4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23d95f43'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="result">
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Đấu với AI — trang chủ">
+        <span class="brand-mark" aria-hidden="true">◉</span>
+        <span>Mắt <em>·</em> AI<small>Quiz nhãn khoa</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="stats.html">Thống kê</a>
+        <a href="about.html">Phương pháp</a>
+        <a class="nav-cta" href="index.html#modes">Làm bài mới</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="result-hero">
+      <div class="wrap">
+        <div id="result-hero">
+          <div class="empty" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.75)">
+            Chưa có kết quả trên thiết bị này. <a href="index.html#modes" style="color:#f0c96e">Làm một bài test</a> để xem kết quả.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap" id="result-body" hidden>
+      <div class="stat-grid" id="result-stats"></div>
+
+      <section class="section-tight" aria-labelledby="chart-title">
+        <div class="chart-card">
+          <div class="chart-head">
+            <div>
+              <p class="kicker">So sánh trực tiếp</p>
+              <h2 id="chart-title">Bạn và 8 mô hình AI</h2>
+              <p id="chart-subtitle">Trên đúng bộ câu hỏi bạn vừa làm.</p>
+            </div>
+            <div class="legend" aria-label="Chú giải">
+              <span><i style="background:#1f7a8c"></i>Ảnh</span>
+              <span><i style="background:#d9a441"></i>Text</span>
+              <span><i style="background:#d95f43"></i>Tổng</span>
+            </div>
+          </div>
+          <div class="chart-scroll">
+            <div class="chart" id="result-chart" role="img" aria-label="Biểu đồ so sánh điểm của bạn và các mô hình AI"></div>
+          </div>
+          <p class="chart-note" id="chart-note"></p>
+          <details class="mt-16">
+            <summary class="small" style="cursor:pointer;font-weight:700;color:var(--teal)">Xem bảng số liệu</summary>
+            <div class="table-scroll mt-8">
+              <table aria-label="Bảng điểm so sánh">
+                <thead><tr><th>Nhánh</th><th>Mô hình</th><th class="num">Ảnh</th><th class="num">Text</th><th class="num">Tổng</th></tr></thead>
+                <tbody id="result-table"></tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="section-tight" aria-labelledby="review-title">
+        <div class="review-toolbar">
+          <div>
+            <p class="kicker">Đối chiếu</p>
+            <h2 id="review-title" style="font-size:clamp(24px,3.4vw,34px)">Từng câu bạn đã làm</h2>
+          </div>
+          <div class="filter-row" role="group" aria-label="Lọc câu hỏi">
+            <button class="filter-btn" data-filter="all" aria-pressed="true" type="button">Tất cả</button>
+            <button class="filter-btn" data-filter="wrong" aria-pressed="false" type="button">Câu sai</button>
+            <button class="filter-btn" data-filter="right" aria-pressed="false" type="button">Câu đúng</button>
+            <select id="modality-filter" class="filter-btn" aria-label="Lọc theo loại ca" style="padding-right:26px">
+              <option value="all">Mọi loại ca</option>
+            </select>
+          </div>
+        </div>
+        <div class="review-list" id="review-list"></div>
+        <div class="empty mt-16 hidden" id="review-empty">Không có câu nào khớp bộ lọc.</div>
+      </section>
+
+      <section class="section-tight" aria-labelledby="save-title">
+        <div class="save-card">
+          <div>
+            <h2 id="save-title">Lưu tên trên bảng xếp hạng?</h2>
+            <p>Kết quả của bạn đã được lưu <strong>ẩn danh</strong> để tính thống kê. Tên và bệnh viện là tùy chọn; chỉ hiện công khai nếu bạn đồng ý. Không lưu email, số điện thoại hay bất kỳ dữ liệu định danh nào khác.</p>
+            <form class="save-form" id="save-form" autocomplete="off">
+              <label>Tên hiển thị
+                <input id="player-name" name="name" maxlength="40" placeholder="VD: BS. Minh">
+              </label>
+              <label>Bệnh viện / nơi công tác
+                <input id="player-hospital" name="hospital" maxlength="60" placeholder="Tùy chọn">
+              </label>
+              <button class="btn btn-dark" id="save-identity" type="submit">Lưu tên</button>
+              <label class="consent-row" style="grid-column:1/-1">
+                <input type="checkbox" id="player-consent">
+                Tôi đồng ý hiển thị tên và bệnh viện trên bảng xếp hạng công khai.
+              </label>
+            </form>
+            <p class="save-status" id="save-status" role="status"></p>
+          </div>
+          <div style="text-align:right">
+            <span class="tag teal" id="save-mode">Ẩn danh</span>
+            <p class="small muted mt-8" style="max-width:150px">Chỉ điểm, đáp án đúng/sai và thời gian làm bài được lưu.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-tight">
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" id="retry-link" href="quiz.html?mode=mini">Làm lại</a>
+          <a class="btn btn-outline" href="stats.html">Xem thống kê cộng đồng</a>
+          <button class="btn btn-ghost" id="share-result" type="button">Sao chép kết quả</button>
+          <a class="btn btn-ghost" href="index.html">Về trang chủ</a>
+        </div>
+        <div class="callout danger mt-24">
+          <div class="icon" aria-hidden="true">!</div>
+          <div>
+            <h3>Nhắc lại: quiz giáo dục, không phải chẩn đoán</h3>
+            <p>Bản thảo v1 chưa qua phản biện. Điểm AI là kết quả nghiên cứu trên ảnh công khai, không phải hiệu năng lâm sàng. Không dùng quiz để chẩn đoán hay điều trị bệnh nhân thật.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <p>Dựa trên nghiên cứu đánh giá MedGemma 2 trong nhãn khoa (bản thảo v1, 11/12/2026). Ảnh từ OCTID, EyeRounds, PMC, Wikimedia Commons và NEI; giấy phép từng ảnh ghi trong phần đối chiếu câu hỏi.</p>
+        <div class="footer-links">
+          <a href="quiz.html?mode=mini">Mini test</a>
+          <a href="quiz.html?mode=full">Full test</a>
+          <a href="stats.html">Thống kê</a>
+          <a href="about.html">Phương pháp</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> MedGemma 2 Ophthalmology Evaluation · Quiz phi thương mại</span>
+        <span>Không dùng cho chẩn đoán lâm sàng</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Xem ảnh phóng to">
+    <div class="lb-bar">
+      <span id="lightbox-caption">Ảnh ca bệnh</span>
+      <button type="button" id="lightbox-close">Đóng</button>
+    </div>
+    <img id="lightbox-img" alt="">
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="firebase-config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

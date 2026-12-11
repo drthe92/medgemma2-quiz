@@ -1,0 +1,562 @@
+[
+  {
+    "case_id": "mcq1",
+    "type": "mcq",
+    "topic_vi": "Viêm giác mạc do nấm",
+    "q_vi": "Loét giác mạc có ổ thâm nhiễm khô, gồ cao, bờ tua rua, tổn thương vệ tinh và ngấn mủ nhỏ, xuất hiện sau chấn thương do vật liệu thực vật. Căn nguyên khả năng nhất là:",
+    "q_en": "A corneal ulcer has a dry, raised infiltrate with a feathery margin, satellite lesions and a small hypopyon after vegetable-matter trauma. The most likely aetiology is:",
+    "options": [
+      {"key": "A", "vi": "Vi khuẩn (Pseudomonas)", "en": "Bacterial (Pseudomonas)"},
+      {"key": "B", "vi": "Herpes simplex", "en": "Herpes simplex"},
+      {"key": "C", "vi": "Nấm", "en": "Fungal"},
+      {"key": "D", "vi": "Acanthamoeba", "en": "Acanthamoeba"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "mcq2",
+    "type": "mcq",
+    "topic_vi": "OCT — phù hoàng điểm đái tháo đường",
+    "q_vi": "Trên OCT hoàng điểm, dịch nội võng mạc dạng nang kèm tăng độ dày trung tâm hoàng điểm ở bệnh nhân đái tháo đường phù hợp nhất với:",
+    "q_en": "On macular OCT, cystoid intraretinal fluid with increased central macular thickness in a diabetic patient is most consistent with:",
+    "options": [
+      {"key": "A", "vi": "AMD khô chỉ có drusen", "en": "Dry AMD with drusen only"},
+      {"key": "B", "vi": "Hoàng điểm bình thường", "en": "Normal macula"},
+      {"key": "C", "vi": "Màng trước võng mạc", "en": "Epiretinal membrane"},
+      {"key": "D", "vi": "Phù hoàng điểm đái tháo đường", "en": "Diabetic macular edema"}
+    ],
+    "answer": "D"
+  },
+  {
+    "case_id": "mcq3",
+    "type": "mcq",
+    "topic_vi": "Glaucoma — thị trường",
+    "q_vi": "Thị trường Humphrey 24-2 cho thấy ám điểm hình cung phía trên, tôn trọng đường giữa ngang, kèm khuyết bờ đĩa thị phía dưới tương ứng. Kiểu tổn thương này đặc trưng nhất của:",
+    "q_en": "A Humphrey 24-2 visual field shows a superior arcuate scotoma that respects the horizontal midline, with a corresponding inferior optic-disc notch. This pattern is most characteristic of:",
+    "options": [
+      {"key": "A", "vi": "Viêm thần kinh thị giác", "en": "Optic neuritis"},
+      {"key": "B", "vi": "Glaucoma", "en": "Glaucoma"},
+      {"key": "C", "vi": "Bong võng mạc", "en": "Retinal detachment"},
+      {"key": "D", "vi": "Thoái hóa hoàng điểm", "en": "Macular degeneration"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "mcq4",
+    "type": "mcq",
+    "topic_vi": "Viêm giác mạc do Herpes",
+    "q_vi": "Tổn thương biểu mô dạng cành cây (dendritic) có đầu tận cùng dạng chùy, bắt màu fluorescein, là dấu hiệu chẩn đoán của:",
+    "q_en": "A branching, tree-like (dendritic) epithelial lesion with terminal bulbs on fluorescein staining is diagnostic of:",
+    "options": [
+      {"key": "A", "vi": "Viêm giác mạc do vi khuẩn", "en": "Bacterial keratitis"},
+      {"key": "B", "vi": "Viêm giác mạc do nấm", "en": "Fungal keratitis"},
+      {"key": "C", "vi": "Viêm giác mạc do Herpes simplex", "en": "Herpes simplex keratitis"},
+      {"key": "D", "vi": "Viêm giác mạc do Acanthamoeba", "en": "Acanthamoeba keratitis"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "mcq5",
+    "type": "mcq",
+    "topic_vi": "AMD khô",
+    "q_vi": "Trên OCT, drusen mềm, bề mặt biểu mô sắc tố võng mạc không đều và không có dịch dưới võng mạc ở người 80 tuổi phù hợp nhất với:",
+    "q_en": "On OCT, soft drusen with irregular retinal pigment epithelium and no subretinal fluid in an 80-year-old is most consistent with:",
+    "options": [
+      {"key": "A", "vi": "AMD ướt có tân mạch hắc mạc", "en": "Wet AMD with choroidal neovascularisation"},
+      {"key": "B", "vi": "Phù hoàng điểm đái tháo đường", "en": "Diabetic macular edema"},
+      {"key": "C", "vi": "AMD khô (không tân mạch)", "en": "Dry (non-neovascular) AMD"},
+      {"key": "D", "vi": "Bệnh hắc mạc trung tâm thanh dịch", "en": "Central serous chorioretinopathy"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "mcq06",
+    "type": "mcq",
+    "topic_vi": "Bệnh võng mạc đái tháo đường",
+    "q_vi": "Bệnh nhân 55 tuổi, đái tháo đường 12 năm, có vi phình mạch, xuất huyết chấm–đốm và xuất tiết cứng ở cực sau, không có tân mạch. Tổn thương sớm nhất nhìn thấy được trên lâm sàng của bệnh võng mạc đái tháo đường là:",
+    "q_en": "A 55-year-old with diabetes for 12 years has microaneurysms, dot-blot haemorrhages and hard exudates in the posterior pole, no neovascularisation. The earliest clinically visible lesion of diabetic retinopathy is:",
+    "options": [
+      {"key": "A", "vi": "Đốm bông gòn", "en": "Cotton-wool spots"},
+      {"key": "B", "vi": "Vi phình mạch", "en": "Microaneurysms"},
+      {"key": "C", "vi": "Tân mạch đĩa thị", "en": "Neovascularisation of the disc"},
+      {"key": "D", "vi": "Xuất huyết dịch kính", "en": "Vitreous haemorrhage"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "mcq07",
+    "type": "mcq",
+    "topic_vi": "Tắc động mạch trung tâm võng mạc",
+    "q_vi": "Bệnh nhân 70 tuổi đột ngột mất thị lực không đau một mắt, có khiếm khuyết đồng tử hướng tâm (RAPD), đĩa thị nhợt nhạt phù nề và đốm đỏ anh đào. Chẩn đoán khả năng nhất là:",
+    "q_en": "A 70-year-old presents with sudden painless loss of vision in one eye, a relative afferent pupillary defect, and a pale, swollen optic disc with a cherry-red spot. The most likely diagnosis is:",
+    "options": [
+      {"key": "A", "vi": "Tắc tĩnh mạch trung tâm võng mạc", "en": "Central retinal vein occlusion"},
+      {"key": "B", "vi": "Viêm thần kinh thị giác", "en": "Optic neuritis"},
+      {"key": "C", "vi": "Xuất huyết dịch kính", "en": "Vitreous haemorrhage"},
+      {"key": "D", "vi": "Tắc động mạch trung tâm võng mạc", "en": "Central retinal artery occlusion"}
+    ],
+    "answer": "D"
+  },
+  {
+    "case_id": "mcq08",
+    "type": "mcq",
+    "topic_vi": "Glaucoma góc đóng cấp",
+    "q_vi": "Điều trị đầu tay phù hợp nhất cho glaucoma góc đóng cấp với nhãn áp 55 mmHg là:",
+    "q_en": "The most appropriate first-line treatment for acute angle-closure glaucoma with intraocular pressure 55 mmHg is:",
+    "options": [
+      {"key": "A", "vi": "Hạ nhãn áp ngay (thuốc tra + toàn thân), sau đó laser mở mống mắt chu vi", "en": "Immediate IOP-lowering therapy (topical + systemic agents) followed by laser peripheral iridotomy"},
+      {"key": "B", "vi": "Theo dõi, hẹn khám lại sau 1 tuần", "en": "Observation and review in one week"},
+      {"key": "C", "vi": "Kháng sinh tra đơn thuần", "en": "Topical antibiotics alone"},
+      {"key": "D", "vi": "Phẫu thuật đục thủy tinh thể ngay, không kiểm soát nhãn áp", "en": "Immediate cataract extraction without IOP control"}
+    ],
+    "answer": "A"
+  },
+  {
+    "case_id": "mcq09",
+    "type": "mcq",
+    "topic_vi": "Viêm giác mạc do Acanthamoeba",
+    "q_vi": "Người đeo kính tiếp xúc đến khám với loét giác mạc đau, đau nhiều không tương xứng với tổn thương và thâm nhiễm hình vòng. Tác nhân khả năng nhất là:",
+    "q_en": "A contact-lens wearer presents with a painful corneal ulcer, severe pain out of proportion to the lesion, and ring infiltrate. The most likely organism is:",
+    "options": [
+      {"key": "A", "vi": "Staphylococcus aureus", "en": "Staphylococcus aureus"},
+      {"key": "B", "vi": "Herpes simplex virus", "en": "Herpes simplex virus"},
+      {"key": "C", "vi": "Acanthamoeba", "en": "Acanthamoeba"},
+      {"key": "D", "vi": "Candida albicans", "en": "Candida albicans"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "mcq10",
+    "type": "mcq",
+    "topic_vi": "Bệnh hắc mạc trung tâm thanh dịch",
+    "q_vi": "Trên OCT, võng mạc thần kinh cảm thụ gồ lên hình vòm kèm dịch dưới võng mạc và hắc mạc dày ở nam 35 tuổi đang căng thẳng, phù hợp nhất với:",
+    "q_en": "On OCT, a dome-shaped elevation of the neurosensory retina with subretinal fluid and a thickened choroid in a 35-year-old man with stress is most consistent with:",
+    "options": [
+      {"key": "A", "vi": "Bệnh hắc mạc trung tâm thanh dịch", "en": "Central serous chorioretinopathy"},
+      {"key": "B", "vi": "AMD ướt", "en": "Wet AMD"},
+      {"key": "C", "vi": "Phù hoàng điểm đái tháo đường", "en": "Diabetic macular edema"},
+      {"key": "D", "vi": "Lỗ hoàng điểm", "en": "Macular hole"}
+    ],
+    "answer": "A"
+  },
+  {
+    "case_id": "mcq11",
+    "type": "mcq",
+    "topic_vi": "AMD ướt",
+    "q_vi": "Dấu hiệu nào trên OCT phân biệt AMD ướt (tân mạch) với AMD khô?",
+    "q_en": "Which finding distinguishes wet (neovascular) AMD from dry AMD on OCT?",
+    "options": [
+      {"key": "A", "vi": "Chỉ có drusen mềm", "en": "Soft drusen only"},
+      {"key": "B", "vi": "Teo địa lý", "en": "Geographic atrophy"},
+      {"key": "C", "vi": "Độ dày võng mạc bình thường", "en": "Normal retinal thickness"},
+      {"key": "D", "vi": "Dịch dưới võng mạc / bong biểu mô sắc tố kèm tân mạch hắc mạc", "en": "Subretinal fluid / pigment epithelial detachment with choroidal neovascularisation"}
+    ],
+    "answer": "D"
+  },
+  {
+    "case_id": "mcq12",
+    "type": "mcq",
+    "topic_vi": "Bệnh võng mạc đái tháo đường tăng sinh",
+    "q_vi": "Bệnh nhân bệnh võng mạc đái tháo đường tăng sinh có xuất huyết dịch kính được điều trị phù hợp nhất bằng:",
+    "q_en": "A patient with proliferative diabetic retinopathy and vitreous haemorrhage is most appropriately treated with:",
+    "options": [
+      {"key": "A", "vi": "Corticoid tra đơn thuần", "en": "Topical steroids alone"},
+      {"key": "B", "vi": "Chỉ theo dõi", "en": "Observation only"},
+      {"key": "C", "vi": "Kháng sinh uống", "en": "Oral antibiotics"},
+      {"key": "D", "vi": "Quang đông toàn võng mạc (và/hoặc anti-VEGF)", "en": "Panretinal photocoagulation (and/or anti-VEGF)"}
+    ],
+    "answer": "D"
+  },
+  {
+    "case_id": "mcq13",
+    "type": "mcq",
+    "topic_vi": "Thị trường / thần kinh nhãn khoa",
+    "q_vi": "Khiếm khuyết thị trường kinh điển của u tuyến yên chèn ép giao thoa thị giác là:",
+    "q_en": "The classic visual field defect of a pituitary adenoma compressing the optic chiasm is:",
+    "options": [
+      {"key": "A", "vi": "Bán manh hai thái dương", "en": "Bitemporal hemianopia"},
+      {"key": "B", "vi": "Bán manh đồng danh", "en": "Homonymous hemianopia"},
+      {"key": "C", "vi": "Ám điểm hình cung", "en": "Arcuate scotoma"},
+      {"key": "D", "vi": "Ám điểm trung tâm", "en": "Central scotoma"}
+    ],
+    "answer": "A"
+  },
+  {
+    "case_id": "mcq14",
+    "type": "mcq",
+    "topic_vi": "Đục thể thủy tinh tuổi già",
+    "q_vi": "Bệnh nhân 65 tuổi giảm thị lực từ từ không đau, đục thể thủy tinh trắng, không đỏ mắt, thị lực chỉnh kính tốt nhất 20/200. Nguyên nhân khả năng nhất là:",
+    "q_en": "A 65-year-old with gradual painless visual loss, a white lens opacity, and no red eye has a best-corrected visual acuity of 20/200. The most likely cause is:",
+    "options": [
+      {"key": "A", "vi": "Glaucoma góc đóng cấp", "en": "Acute angle-closure glaucoma"},
+      {"key": "B", "vi": "Bong võng mạc", "en": "Retinal detachment"},
+      {"key": "C", "vi": "Đục thể thủy tinh tuổi già", "en": "Age-related cataract"},
+      {"key": "D", "vi": "Loét giác mạc", "en": "Corneal ulcer"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "mcq15",
+    "type": "mcq",
+    "topic_vi": "Viêm giác mạc do Herpes — điều trị",
+    "q_vi": "Nhuộm fluorescein loét dạng đuôi gai có đầu tận cùng dạng chùy là đặc trưng của viêm giác mạc do Herpes simplex. Thuốc lựa chọn đầu tiên là:",
+    "q_en": "Fluorescein staining of a dendritic ulcer with terminal bulbs is characteristic of herpes simplex keratitis. The drug of first choice is:",
+    "options": [
+      {"key": "A", "vi": "Natamycin tra", "en": "Topical natamycin"},
+      {"key": "B", "vi": "Acyclovir / trifluridine tra (kháng virus)", "en": "Topical acyclovir / trifluridine (antiviral)"},
+      {"key": "C", "vi": "Fluoroquinolone tra đơn thuần", "en": "Topical fluoroquinolone alone"},
+      {"key": "D", "vi": "Corticoid tra đơn thuần", "en": "Topical corticosteroid alone"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "mcq16",
+    "type": "mcq",
+    "topic_vi": "Xử trí loét giác mạc",
+    "q_vi": "Chống chỉ định nào khi bắt đầu corticoid tra trong loét giác mạc trước khi biết căn nguyên?",
+    "q_en": "Which is a contraindication to starting topical corticosteroids in a corneal ulcer before the aetiology is known?",
+    "options": [
+      {"key": "A", "vi": "Viêm giác mạc do vi khuẩn đã xác định bằng cấy", "en": "Bacterial keratitis confirmed by culture"},
+      {"key": "B", "vi": "Viêm kết mạc dị ứng nhẹ", "en": "Mild allergic conjunctivitis"},
+      {"key": "C", "vi": "Khô mắt", "en": "Dry eye syndrome"},
+      {"key": "D", "vi": "Nghi ngờ viêm giác mạc do Herpes simplex hoặc nấm (corticoid làm nặng nhiễm trùng)", "en": "Suspected herpes simplex or fungal keratitis (steroids worsen infection)"}
+    ],
+    "answer": "D"
+  },
+  {
+    "case_id": "mcq17",
+    "type": "mcq",
+    "topic_vi": "Bệnh võng mạc tăng huyết áp",
+    "q_vi": "Trên soi đáy mắt, xuất huyết hình ngọn lửa, đốm bông gòn và đĩa thị phù nề ở bệnh nhân tăng huyết áp phù hợp nhất với:",
+    "q_en": "On fundus examination, flame-shaped haemorrhages, cotton-wool spots and a swollen disc in a hypertensive patient are most consistent with:",
+    "options": [
+      {"key": "A", "vi": "Bệnh võng mạc tăng huyết áp", "en": "Hypertensive retinopathy"},
+      {"key": "B", "vi": "Bong võng mạc", "en": "Retinal detachment"},
+      {"key": "C", "vi": "Lỗ hoàng điểm", "en": "Macular hole"},
+      {"key": "D", "vi": "Viêm thần kinh thị giác", "en": "Optic neuritis"}
+    ],
+    "answer": "A"
+  },
+  {
+    "case_id": "mcq18",
+    "type": "mcq",
+    "topic_vi": "Lỗ hoàng điểm",
+    "q_vi": "Khuyết toàn bộ chiều dày võng mạc thần kinh cảm thụ tại hố trung tâm trên OCT, kèm mảnh mô nhỏ (operculum), là:",
+    "q_en": "A full-thickness defect of the neurosensory retina at the fovea on OCT, with a small operculum, is:",
+    "options": [
+      {"key": "A", "vi": "Màng trước võng mạc", "en": "Epiretinal membrane"},
+      {"key": "B", "vi": "Phù hoàng điểm dạng nang", "en": "Cystoid macular edema"},
+      {"key": "C", "vi": "Lỗ hoàng điểm toàn chiều dày", "en": "Full-thickness macular hole"},
+      {"key": "D", "vi": "Drusen", "en": "Drusen"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "mcq19",
+    "type": "mcq",
+    "topic_vi": "Phù hoàng điểm đái tháo đường",
+    "q_vi": "Điều trị đầu tay cho phù hoàng điểm đái tháo đường liên quan trung tâm hoàng điểm là:",
+    "q_en": "The first-line treatment for diabetic macular edema involving the centre of the macula is:",
+    "options": [
+      {"key": "A", "vi": "Quang đông toàn võng mạc", "en": "Panretinal photocoagulation"},
+      {"key": "B", "vi": "Tiêm anti-VEGF nội nhãn", "en": "Intravitreal anti-VEGF injection"},
+      {"key": "C", "vi": "NSAID tra đơn thuần", "en": "Topical NSAIDs alone"},
+      {"key": "D", "vi": "Corticoid toàn thân", "en": "Systemic corticosteroids"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "mcq20",
+    "type": "mcq",
+    "topic_vi": "Bong võng mạc",
+    "q_vi": "Bệnh nhân than phiền chớp sáng và ruồi bay, có bóng tối ở thị trường phía trên, khám thấy rách võng mạc. Bước tiếp theo cấp thiết nhất là:",
+    "q_en": "A patient complains of flashes and floaters, a shadow in the superior visual field, and on examination has a retinal tear. The most urgent next step is:",
+    "options": [
+      {"key": "A", "vi": "Trấn an, hẹn khám lại 3 tháng", "en": "Reassurance and review in 3 months"},
+      {"key": "B", "vi": "Kháng sinh tra", "en": "Topical antibiotics"},
+      {"key": "C", "vi": "Laser điều trị bệnh võng mạc đái tháo đường", "en": "Laser for diabetic retinopathy"},
+      {"key": "D", "vi": "Chuyển khám cấp cứu để đánh giá bong võng mạc / laser hoặc phẫu thuật", "en": "Urgent referral for retinal detachment assessment / laser or surgery"}
+    ],
+    "answer": "D"
+  },
+  {
+    "case_id": "mcq21",
+    "type": "mcq",
+    "topic_vi": "Glaucoma",
+    "q_vi": "Tỷ lệ cup/đĩa 0,8 với mỏng bờ đĩa phía dưới và ám điểm hình cung phía trên tương ứng phù hợp nhất với:",
+    "q_en": "Cup-to-disc ratio 0.8 with inferior rim thinning and a corresponding superior arcuate scotoma is most consistent with:",
+    "options": [
+      {"key": "A", "vi": "Glaucoma góc mở nguyên phát", "en": "Primary open-angle glaucoma"},
+      {"key": "B", "vi": "Viêm thần kinh thị giác", "en": "Optic neuritis"},
+      {"key": "C", "vi": "Bệnh võng mạc đái tháo đường", "en": "Diabetic retinopathy"},
+      {"key": "D", "vi": "Đục thể thủy tinh", "en": "Cataract"}
+    ],
+    "answer": "A"
+  },
+  {
+    "case_id": "mcq22",
+    "type": "mcq",
+    "topic_vi": "Viêm giác mạc do vi khuẩn",
+    "q_vi": "Tác nhân nào thường gặp nhất trong viêm giác mạc do vi khuẩn ở người đeo kính tiếp xúc?",
+    "q_en": "Which organism is most commonly associated with bacterial keratitis in contact-lens wearers?",
+    "options": [
+      {"key": "A", "vi": "Streptococcus pneumoniae", "en": "Streptococcus pneumoniae"},
+      {"key": "B", "vi": "Nấm (Fusarium)", "en": "Fungus (Fusarium)"},
+      {"key": "C", "vi": "Pseudomonas aeruginosa", "en": "Pseudomonas aeruginosa"},
+      {"key": "D", "vi": "Acanthamoeba", "en": "Acanthamoeba"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "mcq23",
+    "type": "mcq",
+    "topic_vi": "Viêm giác mạc do nấm",
+    "q_vi": "Natamycin 5% là điều trị tra đầu tay cho:",
+    "q_en": "Natamycin 5% is the first-line topical treatment for:",
+    "options": [
+      {"key": "A", "vi": "Viêm giác mạc do vi khuẩn", "en": "Bacterial keratitis"},
+      {"key": "B", "vi": "Viêm giác mạc do nấm", "en": "Fungal keratitis"},
+      {"key": "C", "vi": "Viêm giác mạc do Herpes simplex", "en": "Herpes simplex keratitis"},
+      {"key": "D", "vi": "Viêm giác mạc do Acanthamoeba", "en": "Acanthamoeba keratitis"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "mcq24",
+    "type": "mcq",
+    "topic_vi": "Bệnh võng mạc đái tháo đường tăng sinh",
+    "q_vi": "Bệnh nhân 60 tuổi đái tháo đường có tân mạch đĩa thị, xuất huyết dịch kính và bong võng mạc co kéo. Được phân loại là:",
+    "q_en": "A 60-year-old with diabetes has neovascularisation of the disc, vitreous haemorrhage and tractional retinal detachment. This is classified as:",
+    "options": [
+      {"key": "A", "vi": "Bệnh võng mạc đái tháo đường tăng sinh", "en": "Proliferative diabetic retinopathy"},
+      {"key": "B", "vi": "Bệnh võng mạc đái tháo đường không tăng sinh nhẹ", "en": "Non-proliferative diabetic retinopathy, mild"},
+      {"key": "C", "vi": "Chỉ phù hoàng điểm đái tháo đường", "en": "Diabetic macular edema only"},
+      {"key": "D", "vi": "Bệnh võng mạc tăng huyết áp", "en": "Hypertensive retinopathy"}
+    ],
+    "answer": "A"
+  },
+  {
+    "case_id": "mcq25",
+    "type": "mcq",
+    "topic_vi": "Glaucoma — thị trường",
+    "q_vi": "Xét nghiệm nhạy nhất để phát hiện sớm mất thị trường do glaucoma là:",
+    "q_en": "The most sensitive test for detecting early glaucomatous visual field loss is:",
+    "options": [
+      {"key": "A", "vi": "Bảng thị lực", "en": "Visual acuity chart"},
+      {"key": "B", "vi": "Thị trường tự động chuẩn (Humphrey 24-2)", "en": "Standard automated perimetry (Humphrey 24-2)"},
+      {"key": "C", "vi": "Chỉ chụp ảnh đáy mắt", "en": "Fundus photography alone"},
+      {"key": "D", "vi": "Test sắc giác", "en": "Colour vision test"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "mcq26",
+    "type": "mcq",
+    "topic_vi": "AMD ướt",
+    "q_vi": "Bệnh nhân AMD ướt có tân mạch hắc mạc dưới hố trung tâm được điều trị tốt nhất bằng:",
+    "q_en": "A patient with wet AMD and subfoveal choroidal neovascularisation is best treated with:",
+    "options": [
+      {"key": "A", "vi": "Chỉ bổ sung vitamin uống", "en": "Oral vitamin supplements alone"},
+      {"key": "B", "vi": "Tiêm anti-VEGF nội nhãn", "en": "Intravitreal anti-VEGF"},
+      {"key": "C", "vi": "Kháng sinh tra", "en": "Topical antibiotics"},
+      {"key": "D", "vi": "Laser mở mống mắt chu vi", "en": "Laser peripheral iridotomy"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "mcq27",
+    "type": "mcq",
+    "topic_vi": "Màng trước võng mạc",
+    "q_vi": "Trên OCT, chất tăng phản xạ nằm trên màng giới hạn trong, làm biến dạng đường viền hố trung tâm, phù hợp nhất với:",
+    "q_en": "On OCT, hyperreflective material above the internal limiting membrane with distortion of the foveal contour is most consistent with:",
+    "options": [
+      {"key": "A", "vi": "Lỗ hoàng điểm", "en": "Macular hole"},
+      {"key": "B", "vi": "Phù hoàng điểm đái tháo đường", "en": "Diabetic macular edema"},
+      {"key": "C", "vi": "Màng trước võng mạc", "en": "Epiretinal membrane"},
+      {"key": "D", "vi": "Hoàng điểm bình thường", "en": "Normal macula"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "mcq28",
+    "type": "mcq",
+    "topic_vi": "Viêm giác mạc do nấm",
+    "q_vi": "Dấu hiệu đặc trưng của viêm giác mạc do nấm trên sinh hiển vi khám bệnh là:",
+    "q_en": "The hallmark of fungal keratitis on slit-lamp examination is:",
+    "options": [
+      {"key": "A", "vi": "Ổ thâm nhiễm khô, gồ cao, bờ tua rua và tổn thương vệ tinh", "en": "Dry, raised infiltrate with feathery margins and satellite lesions"},
+      {"key": "B", "vi": "Tổn thương dạng đuôi gai có đầu tận cùng dạng chùy", "en": "Dendritic lesion with terminal bulbs"},
+      {"key": "C", "vi": "Thâm nhiễm hình vòng, đau dữ dội", "en": "Ring infiltrate with severe pain"},
+      {"key": "D", "vi": "Chỉ có ngấn mủ, không có thâm nhiễm", "en": "Hypopyon only, without infiltrate"}
+    ],
+    "answer": "A"
+  },
+  {
+    "case_id": "mcq29",
+    "type": "mcq",
+    "topic_vi": "Tắc tĩnh mạch võng mạc",
+    "q_vi": "Phát biểu nào về tắc tĩnh mạch trung tâm võng mạc là đúng?",
+    "q_en": "Which statement about central retinal vein occlusion is correct?",
+    "options": [
+      {"key": "A", "vi": "Luôn có đốm đỏ anh đào", "en": "It always presents with a cherry-red spot"},
+      {"key": "B", "vi": "Không đau với đáy mắt bình thường", "en": "It is painless with a normal fundus"},
+      {"key": "C", "vi": "Không bao giờ gây phù hoàng điểm", "en": "It never causes macular edema"},
+      {"key": "D", "vi": "Thường có xuất huyết võng mạc lan rộng (“đáy mắt máu và sấm”) và có thể gây phù hoàng điểm", "en": "It typically shows widespread retinal haemorrhages (\"blood and thunder\" fundus) and may cause macular edema"}
+    ],
+    "answer": "D"
+  },
+  {
+    "case_id": "mcq30",
+    "type": "mcq",
+    "topic_vi": "Glaucoma góc đóng cấp",
+    "q_vi": "Bệnh nhân 45 tuổi đột ngột đau nhức đỏ mắt một bên, sợ ánh sáng, sung huyết rìa, đồng tử nhỏ và nhãn áp 50 mmHg, khả năng nhất là:",
+    "q_en": "A 45-year-old with sudden unilateral painful red eye, photophobia, ciliary injection, small pupil and IOP 50 mmHg most likely has:",
+    "options": [
+      {"key": "A", "vi": "Viêm kết mạc do vi khuẩn", "en": "Bacterial conjunctivitis"},
+      {"key": "B", "vi": "Chỉ loét dạng đuôi gai do Herpes", "en": "Herpes dendritic ulcer alone"},
+      {"key": "C", "vi": "Khô mắt", "en": "Dry eye syndrome"},
+      {"key": "D", "vi": "Glaucoma góc đóng cấp", "en": "Acute angle-closure glaucoma"}
+    ],
+    "answer": "D"
+  },
+  {
+    "case_id": "vig01",
+    "type": "vignette",
+    "topic_vi": "Viêm giác mạc do nấm",
+    "q_vi": "Nam 45 tuổi, nông dân, đến khám 2 tuần sau chấn thương mắt do vật liệu thực vật: mắt đau đỏ, ổ thâm nhiễm giác mạc khô gồ cao bờ tua rua, tổn thương vệ tinh và ngấn mủ nhỏ. Chẩn đoán khả năng nhất và điều trị đầu tay là gì?",
+    "q_en": "A 45-year-old farmer presents 2 weeks after vegetable-matter trauma to the eye with a painful red eye, a dry raised corneal infiltrate with a feathery margin, satellite lesions and a small hypopyon. What is the most likely diagnosis, and what is the first-line treatment?",
+    "options": [
+      {"key": "A", "vi": "Viêm giác mạc do nấm; natamycin 5% tra"},
+      {"key": "B", "vi": "Viêm giác mạc do Pseudomonas; fluoroquinolone tra"},
+      {"key": "C", "vi": "Viêm giác mạc do Herpes simplex; acyclovir tra"},
+      {"key": "D", "vi": "Viêm giác mạc do Acanthamoeba; PHMB tra"}
+    ],
+    "answer": "A"
+  },
+  {
+    "case_id": "vig02",
+    "type": "vignette",
+    "topic_vi": "Viêm giác mạc do vi khuẩn",
+    "q_vi": "Nam 28 tuổi đeo kính tiếp xúc, mắt đau đỏ, thâm nhiễm giác mạc trung tâm kèm ngấn mủ, nhuộm Gram thấy trực khuẩn Gram âm. Tác nhân và điều trị khả năng nhất là gì?",
+    "q_en": "A 28-year-old contact-lens wearer presents with a painful red eye, a central corneal infiltrate with hypopyon, and Gram stain showing Gram-negative rods. What is the most likely organism and treatment?",
+    "options": [
+      {"key": "A", "vi": "Viêm giác mạc do nấm Fusarium; natamycin tra"},
+      {"key": "B", "vi": "Viêm giác mạc do Pseudomonas aeruginosa; fluoroquinolone tra"},
+      {"key": "C", "vi": "Viêm giác mạc do Herpes simplex; acyclovir tra"},
+      {"key": "D", "vi": "Viêm giác mạc do Acanthamoeba; PHMB tra"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "vig03",
+    "type": "vignette",
+    "topic_vi": "Viêm giác mạc do Herpes",
+    "q_vi": "Nữ 35 tuổi đau đỏ mắt tái phát, sợ ánh sáng, tổn thương dạng đuôi gai có đầu tận cùng dạng chùy khi nhuộm fluorescein. Chẩn đoán, điều trị và điều gì phải tránh?",
+    "q_en": "A 35-year-old with a recurrent red eye and photophobia has a dendritic lesion with terminal bulbs on fluorescein staining. What is the diagnosis and treatment, and what must be avoided?",
+    "options": [
+      {"key": "A", "vi": "Viêm giác mạc do nấm; natamycin tra; tránh kháng sinh tra"},
+      {"key": "B", "vi": "Viêm giác mạc do vi khuẩn; fluoroquinolone tra; tránh corticoid tra"},
+      {"key": "C", "vi": "Viêm giác mạc do Herpes simplex; kháng virus tra; tránh corticoid tra"},
+      {"key": "D", "vi": "Viêm giác mạc do Acanthamoeba; PHMB tra; tránh đeo kính tiếp xúc"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "vig04",
+    "type": "vignette",
+    "topic_vi": "AMD ướt",
+    "q_vi": "Nam 78 tuổi đột ngột nhìn méo hình trung tâm (metamorphopsia). OCT cho thấy dịch dưới võng mạc và bong biểu mô sắc tố. Chẩn đoán và điều trị là gì?",
+    "q_en": "A 78-year-old reports sudden central distortion (metamorphopsia). OCT shows subretinal fluid and pigment epithelial detachment. What is the diagnosis and treatment?",
+    "options": [
+      {"key": "A", "vi": "AMD khô; chỉ theo dõi"},
+      {"key": "B", "vi": "AMD ướt (tân mạch); tiêm anti-VEGF nội nhãn"},
+      {"key": "C", "vi": "Bệnh hắc mạc trung tâm thanh dịch; theo dõi, tránh corticoid"},
+      {"key": "D", "vi": "Phù hoàng điểm đái tháo đường; tiêm anti-VEGF nội nhãn"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "vig05",
+    "type": "vignette",
+    "topic_vi": "Phù hoàng điểm đái tháo đường",
+    "q_vi": "Nữ 60 tuổi đái tháo đường giảm thị lực trung tâm từ từ. OCT có dịch nội võng mạc dạng nang và tăng độ dày trung tâm hoàng điểm. Chẩn đoán và điều trị đầu tay là gì?",
+    "q_en": "A 60-year-old diabetic reports gradual central visual loss. OCT shows cystoid intraretinal fluid with increased central macular thickness. What is the diagnosis and first-line treatment?",
+    "options": [
+      {"key": "A", "vi": "Phù hoàng điểm đái tháo đường; tiêm anti-VEGF nội nhãn"},
+      {"key": "B", "vi": "AMD ướt; tiêm anti-VEGF nội nhãn"},
+      {"key": "C", "vi": "Bệnh hắc mạc trung tâm thanh dịch; theo dõi"},
+      {"key": "D", "vi": "Bệnh võng mạc đái tháo đường tăng sinh; quang đông toàn võng mạc"}
+    ],
+    "answer": "A"
+  },
+  {
+    "case_id": "vig06",
+    "type": "vignette",
+    "topic_vi": "Glaucoma góc đóng cấp",
+    "q_vi": "Nữ 62 tuổi đột ngột đau mắt dữ dội, đau đầu, buồn nôn, nhìn quầng sáng, nhãn áp 55 mmHg và đồng tử giãn vừa. Chẩn đoán và xử trí ngay là gì?",
+    "q_en": "A 62-year-old woman presents with sudden severe eye pain, headache, nausea, halos around lights, intraocular pressure 55 mmHg and a mid-dilated pupil. What is the diagnosis and immediate management?",
+    "options": [
+      {"key": "A", "vi": "Viêm màng bồ đào cấp; corticoid tra"},
+      {"key": "B", "vi": "Glaucoma góc đóng cấp; hạ nhãn áp khẩn, sau đó laser mở mống mắt chu vi"},
+      {"key": "C", "vi": "Viêm kết mạc; kháng sinh tra"},
+      {"key": "D", "vi": "Tắc động mạch trung tâm võng mạc; theo dõi"}
+    ],
+    "answer": "B"
+  },
+  {
+    "case_id": "vig07",
+    "type": "vignette",
+    "topic_vi": "Bong võng mạc",
+    "q_vi": "Nam 58 tuổi cận thị, chớp sáng, ruồi bay và bóng tối ở thị trường phía trên. Khám thấy rách võng mạc. Chẩn đoán và mức độ cấp thiết là gì?",
+    "q_en": "A 58-year-old myope reports flashes, floaters and a shadow in the superior visual field. Examination finds a retinal tear. What is the diagnosis and how urgent is it?",
+    "options": [
+      {"key": "A", "vi": "Bong võng mạc co kéo; theo dõi 3 tháng"},
+      {"key": "B", "vi": "Xuất huyết dịch kính; nghỉ ngơi"},
+      {"key": "C", "vi": "Bong võng mạc do rách (nguy cơ); chuyển khám cấp cứu để laser/phẫu thuật"},
+      {"key": "D", "vi": "Viêm màng bồ đào; corticoid"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "vig08",
+    "type": "vignette",
+    "topic_vi": "Bệnh võng mạc đái tháo đường",
+    "q_vi": "Nam 55 tuổi đái tháo đường có tân mạch đĩa thị và xuất huyết dịch kính. Đây là giai đoạn nào và điều trị ra sao?",
+    "q_en": "A 55-year-old diabetic has neovascularisation of the disc and vitreous haemorrhage. What stage is this and what is the treatment?",
+    "options": [
+      {"key": "A", "vi": "Bệnh võng mạc đái tháo đường không tăng sinh nhẹ; theo dõi"},
+      {"key": "B", "vi": "Phù hoàng điểm đái tháo đường; anti-VEGF đơn thuần"},
+      {"key": "C", "vi": "Bệnh võng mạc đái tháo đường tăng sinh; quang đông toàn võng mạc và/hoặc anti-VEGF"},
+      {"key": "D", "vi": "Bệnh võng mạc tăng huyết áp; kiểm soát huyết áp"}
+    ],
+    "answer": "C"
+  },
+  {
+    "case_id": "vig09",
+    "type": "vignette",
+    "topic_vi": "Tắc động mạch trung tâm võng mạc",
+    "q_vi": "Nam 70 tuổi đột ngột mất thị lực không đau một mắt, RAPD, võng mạc nhợt nhạt và đốm đỏ anh đào. Chẩn đoán và mức độ cấp thiết là gì?",
+    "q_en": "A 70-year-old presents with sudden painless loss of vision in one eye, a relative afferent pupillary defect, a pale retina and a cherry-red spot. What is the diagnosis and how urgent is it?",
+    "options": [
+      {"key": "A", "vi": "Tắc tĩnh mạch trung tâm võng mạc; theo dõi"},
+      {"key": "B", "vi": "Viêm thần kinh thị giác; corticoid"},
+      {"key": "C", "vi": "Bong võng mạc; phẫu thuật trì hoãn"},
+      {"key": "D", "vi": "Tắc động mạch trung tâm võng mạc; cấp cứu mắt, khẩn trương đánh giá đột quỵ"}
+    ],
+    "answer": "D"
+  },
+  {
+    "case_id": "vig10",
+    "type": "vignette",
+    "topic_vi": "Bệnh hắc mạc trung tâm thanh dịch",
+    "q_vi": "Nam 38 tuổi đang căng thẳng, nhìn mờ trung tâm. OCT có dịch dưới võng mạc, hắc mạc dày và không có drusen. Chẩn đoán và xử trí là gì?",
+    "q_en": "A 38-year-old man under stress reports central blur. OCT shows subretinal fluid with a thick choroid and no drusen. What is the diagnosis and management?",
+    "options": [
+      {"key": "A", "vi": "AMD ướt; anti-VEGF"},
+      {"key": "B", "vi": "Phù hoàng điểm đái tháo đường; anti-VEGF"},
+      {"key": "C", "vi": "Bong võng mạc; phẫu thuật"},
+      {"key": "D", "vi": "Bệnh hắc mạc trung tâm thanh dịch; theo dõi và kiểm soát yếu tố nguy cơ, tránh corticoid"}
+    ],
+    "answer": "D"
+  }
+]

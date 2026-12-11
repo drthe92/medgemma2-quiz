@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đấu với AI — Quiz nhãn khoa MedGemma 2</title>
+  <meta name="description" content="Làm 20 hoặc 135 câu chẩn đoán nhãn khoa, rồi so sánh điểm của bạn với 8 mô hình AI trên đúng cùng bộ câu hỏi.">
+  <meta name="theme-color" content="#0e4d53">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e5b62'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f4efe4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23d95f43'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Đấu với AI — trang chủ">
+        <span class="brand-mark" aria-hidden="true">◉</span>
+        <span>Mắt <em>·</em> AI<small>Quiz nhãn khoa</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html" aria-current="page">Trang chủ</a>
+        <a href="stats.html">Thống kê</a>
+        <a href="about.html">Phương pháp</a>
+        <a class="nav-cta" href="#modes">Làm bài</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">MedGemma 2 · Nghiên cứu nhãn khoa</p>
+          <h1>Bạn đọc ảnh<br><span>giỏi hơn AI?</span></h1>
+          <p class="lede">20 hoặc 135 ca nhãn khoa thật. Chọn đáp án, rồi xem bạn đứng ở đâu so với 8 mô hình AI trên đúng bộ câu hỏi của nghiên cứu.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="quiz.html?mode=mini">Mini test · 20 câu <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-quiet btn-lg" href="quiz.html?mode=full">Full test · 135 câu</a>
+          </div>
+          <p class="micro"><strong>Không cần đăng nhập.</strong> Không thu thập email, số điện thoại hay cookie quảng cáo.</p>
+        </div>
+
+        <aside class="scorecard" aria-label="Bảng điểm tham khảo của các mô hình AI">
+          <div class="scorecard-head">
+            <div>
+              <h2>Bảng điểm nghiên cứu</h2>
+              <p>Full test · 135 ca · 8 mô hình</p>
+            </div>
+            <span class="scorecard-badge">Bản thảo v1</span>
+          </div>
+          <div class="mini-score" id="hero-scoreboard" aria-live="polite"></div>
+          <div class="scorecard-foot">
+            <span>Điểm AI trên đúng bộ câu hỏi</span>
+            <a href="stats.html">Xem chi tiết →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="trust-strip" aria-label="Thông tin nhanh về bộ test">
+        <div class="trust-item"><strong>135</strong><span>ca lâm sàng &amp; hình ảnh</span></div>
+        <div class="trust-item"><strong>95</strong><span>ảnh nhãn khoa đóng băng</span></div>
+        <div class="trust-item"><strong>8</strong><span>mô hình AI đối chứng</span></div>
+        <div class="trust-item"><strong>0</strong><span>dữ liệu định danh bắt buộc</span></div>
+      </div>
+    </div>
+
+    <section class="section" id="modes">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Chọn chế độ</p>
+            <h2>Bắt đầu đọc ảnh</h2>
+          </div>
+          <p>Mỗi câu một trang, có thanh tiến độ và đồng hồ tham khảo. Bạn có thể quay lại sửa câu trước khi nộp.</p>
+        </div>
+
+        <div class="mode-grid">
+          <article class="mode-card featured">
+            <div class="mode-top">
+              <div>
+                <div class="mode-num">20<small>câu · khoảng 10 phút</small></div>
+                <h3>Mini test</h3>
+              </div>
+              <span class="tag gold">Khuyên dùng lần đầu</span>
+            </div>
+            <p>Bộ 20 câu do Muse chọn: cân bằng nhóm bệnh và ưu tiên các ca mà 8 mô hình AI bất đồng nhiều nhất. Đủ nhanh để làm trong giờ nghỉ, đủ khó để phân biệt.</p>
+            <div class="chips">
+              <span class="tag teal">14 ca ảnh</span>
+              <span class="tag">6 ca text</span>
+              <span class="tag">5 OCT</span>
+              <span class="tag">4 trắc nghiệm</span>
+              <span class="tag">2 vignette</span>
+            </div>
+            <div class="mode-foot">
+              <span class="time">Không giới hạn thời gian</span>
+              <a class="btn btn-primary" href="quiz.html?mode=mini">Làm mini test <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-top">
+              <div>
+                <div class="mode-num">135<small>câu · khoảng 45–60 phút</small></div>
+                <h3>Full test</h3>
+              </div>
+              <span class="tag">Toàn bộ nghiên cứu</span>
+            </div>
+            <p>Toàn bộ bộ test đóng băng: 95 ca ảnh (OCT, giác mạc, đáy mắt, thị trường) và 40 ca text. So sánh trực tiếp với điểm của cả 8 nhánh AI.</p>
+            <div class="chips">
+              <span class="tag teal">95 ca ảnh</span>
+              <span class="tag">40 ca text</span>
+              <span class="tag">35 OCT</span>
+              <span class="tag">30 trắc nghiệm</span>
+              <span class="tag">10 vignette</span>
+            </div>
+            <div class="mode-foot">
+              <span class="time">Có thể tạm dừng, tự lưu trên máy</span>
+              <a class="btn btn-dark" href="quiz.html?mode=full">Làm full test <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap">
+        <div class="steps">
+          <div class="step">
+            <h3>Chọn đáp án</h3>
+            <p>Mỗi câu có 3–4 lựa chọn chẩn đoán. Ảnh có thể phóng to; nguồn và giấy phép ảnh hiện ngay dưới hình.</p>
+          </div>
+          <div class="step">
+            <h3>Xem kết quả</h3>
+            <p>Điểm tổng, điểm ảnh, điểm text và điểm OCT riêng. Biểu đồ so sánh bạn với từng mô hình AI trên đúng bộ câu đã làm.</p>
+          </div>
+          <div class="step">
+            <h3>Đối chiếu từng câu</h3>
+            <p>Mở từng câu để xem đáp án đúng, lựa chọn của bạn và mô hình nào đúng/sai — kèm nguồn ảnh và mô tả gốc.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Nghiên cứu nền</p>
+            <h2>8 mô hình, một bộ câu hỏi</h2>
+          </div>
+          <p>Cùng 135 ca, cùng đáp án, cùng cách chấm. Điểm dưới đây là kết quả đã công bố trong bản thảo v1.</p>
+        </div>
+        <div class="panel">
+          <div class="table-scroll">
+            <table aria-label="Điểm của 8 mô hình AI trên full test">
+              <thead>
+                <tr><th>Nhánh</th><th>Mô hình</th><th class="num">Ảnh /95</th><th class="num">Text /40</th><th class="num">Tổng /135</th></tr>
+              </thead>
+              <tbody id="home-model-table"></tbody>
+            </table>
+          </div>
+          <p class="chart-note">Nhánh F (Gemini 4 Neon) chỉ chạy 95 ca ảnh, không chạy 40 ca text. Điểm tổng của F vì vậy chỉ tính trên 95 ca ảnh và được ghi rõ khi so sánh.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap">
+        <div class="callout danger">
+          <div class="icon" aria-hidden="true">!</div>
+          <div>
+            <h3>Đây là quiz giáo dục, không phải công cụ chẩn đoán</h3>
+            <p>Bản thảo v1 chưa qua phản biện độc lập. Quiz dùng để so sánh và học cách đọc ảnh — không dùng để chẩn đoán hay điều trị bệnh nhân thật. Ca bệnh là ảnh công khai, đã khử định danh, không phải hồ sơ lâm sàng đầy đủ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" style="margin-bottom:10px"><span class="brand-mark" aria-hidden="true">◉</span><span>Mắt <em>·</em> AI<small>Quiz nhãn khoa</small></span></a>
+          <p>Dựa trên nghiên cứu đánh giá MedGemma 2 trong nhãn khoa (bản thảo v1, 11/12/2026). Ảnh từ OCTID, EyeRounds, PMC, Wikimedia Commons và NEI; giấy phép từng ảnh ghi trong phần đối chiếu câu hỏi. Không thu thập email, số điện thoại hay cookie quảng cáo.</p>
+        </div>
+        <div class="footer-links">
+          <a href="quiz.html?mode=mini">Mini test</a>
+          <a href="quiz.html?mode=full">Full test</a>
+          <a href="stats.html">Thống kê</a>
+          <a href="about.html">Phương pháp</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> MedGemma 2 Ophthalmology Evaluation · Quiz phi thương mại</span>
+        <span>Không dùng cho chẩn đoán lâm sàng</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="firebase-config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

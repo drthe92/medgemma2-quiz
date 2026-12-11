@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phương pháp &amp; dữ liệu — Đấu với AI</title>
+  <meta name="description" content="Cách xây bộ test, cách chấm điểm, 8 nhánh AI, giấy phép ảnh và giới hạn của nghiên cứu MedGemma 2 nhãn khoa.">
+  <meta name="theme-color" content="#0e4d53">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e5b62'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f4efe4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23d95f43'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Đấu với AI — trang chủ">
+        <span class="brand-mark" aria-hidden="true">◉</span>
+        <span>Mắt <em>·</em> AI<small>Quiz nhãn khoa</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="stats.html">Thống kê</a>
+        <a href="about.html" aria-current="page">Phương pháp</a>
+        <a class="nav-cta" href="index.html#modes">Làm bài</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="kicker">Minh bạch phương pháp</p>
+        <h1>Bộ test này được xây thế nào?</h1>
+        <p>Tóm tắt đủ để bạn đọc kết quả một cách có phê phán: dữ liệu, cách chấm, 8 nhánh AI, giấy phép ảnh và những giới hạn đã biết.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="prose">
+        <h2>1. Nghiên cứu gốc</h2>
+        <p>Đây là bộ quiz chuyển thể từ nghiên cứu <strong>đánh giá MedGemma 2 trong nhãn khoa</strong> (bản thảo v1, 11/12/2026). Nghiên cứu so sánh hai mô hình y khoa chuyên biệt của Google (MedGemma 2 E4B và 26B) với các pipeline truy xuất tri thức (MED-RAG) và các mô hình đa dụng cùng thời (DeepSeek, Gemini 4 Hydrogen, Gemini 4 Neon) trên một bộ test nhãn khoa đóng băng.</p>
+        <p>Bộ test gồm <strong>135 ca</strong>: 95 ca ảnh (OCT 35, loét giác mạc 22, đáy mắt 25, thị trường Humphrey 13) và 40 ca text (30 trắc nghiệm, 10 tình huống lâm sàng). Ảnh được tải một lần, kiểm tra SHA-256 và đóng băng để mọi nhánh chạy trên đúng cùng một tập dữ liệu.</p>
+        <p>Bản thảo v1 <strong>chưa qua phản biện độc lập</strong>. Con số trên quiz là kết quả của một lần chạy mỗi nhánh, không phải ước lượng hiệu năng lâm sàng.</p>
+
+        <h2>2. Tám nhánh AI</h2>
+        <div class="table-scroll">
+          <table aria-label="Mô tả 8 nhánh AI">
+            <thead><tr><th>Nhánh</th><th>Mô hình / pipeline</th><th>Truy xuất</th><th>Số ca</th></tr></thead>
+            <tbody>
+              <tr><td><strong>A</strong></td><td>MedGemma 2 E4B zero-shot (4-bit, Ollama)</td><td>Không</td><td>135</td></tr>
+              <tr><td><strong>26B</strong></td><td>MedGemma 2 26B-A4B zero-shot (Q4_K_M, llama.cpp)</td><td>Không</td><td>135</td></tr>
+              <tr><td><strong>B</strong></td><td>E4B + MED-RAG (mô tả ảnh → truy xuất → chẩn đoán)</td><td>Có</td><td>135</td></tr>
+              <tr><td><strong>B0</strong></td><td>E4B mô tả ảnh rồi chẩn đoán, không truy xuất</td><td>Không</td><td>135</td></tr>
+              <tr><td><strong>C</strong></td><td>DeepSeek + MED-RAG</td><td>Có</td><td>135</td></tr>
+              <tr><td><strong>D</strong></td><td>DeepSeek thuần</td><td>Không</td><td>135</td></tr>
+              <tr><td><strong>E</strong></td><td>Gemini 4 Hydrogen High</td><td>Không</td><td>135</td></tr>
+              <tr><td><strong>F</strong></td><td>Gemini 4 Neon High</td><td>Không</td><td>95 ca ảnh</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small muted mt-8">Nhánh F không chạy 40 ca text. Khi so sánh full test, F chỉ được tính trên 95 ca ảnh và luôn được ghi rõ.</p>
+
+        <h2>3. Cách chấm điểm</h2>
+        <ul>
+          <li><strong>Ca ảnh:</strong> đúng khi chẩn đoán trùng nhóm bệnh của đáp án gốc (ví dụ AMD, DME, Normal, Fungal). Quiz hiển thị 4 lựa chọn lấy từ các nhóm bệnh của cùng loại ảnh; riêng thị trường chỉ có 3 nhóm bệnh trong manifest nên hiển thị 3 lựa chọn.</li>
+          <li><strong>Trắc nghiệm:</strong> đúng khi chọn đúng chữ cái đáp án gốc. Thứ tự lựa chọn giữ nguyên như bản nghiên cứu.</li>
+          <li><strong>Tình huống lâm sàng:</strong> bản gốc là câu hỏi mở, được chuyển thành 4 lựa chọn kết hợp chẩn đoán + xử trí. Điểm AI vẫn lấy từ chấm đáp án mở gốc, không phải từ việc chọn trong 4 lựa chọn.</li>
+          <li><strong>Điểm AI:</strong> lấy từ file kết quả đã chấm của từng nhánh, không chấm lại. Vì vậy đây là so sánh trên cùng ca bệnh, không phải cùng định dạng câu hỏi.</li>
+          <li><strong>Điểm tổng:</strong> số câu đúng / số câu đã làm. Điểm ảnh, text, OCT được tính riêng trên đúng tập con tương ứng.</li>
+        </ul>
+
+        <h2>4. Mini test 20 câu</h2>
+        <p>Mini test do Muse chọn từ 135 ca, ưu tiên hai tiêu chí: cân bằng nhóm bệnh và các ca mà 8 mô hình AI bất đồng (2–6/8 mô hình đúng) để có tính phân biệt. Cơ cấu: 14 ca ảnh (OCT 5, giác mạc 3, đáy mắt 4, thị trường 2) và 6 ca text (4 trắc nghiệm, 2 vignette).</p>
+        <p>Vì là mẫu chọn có chủ đích, điểm mini test <strong>không đại diện</strong> cho toàn bộ 135 ca; đừng so trực tiếp điểm mini với điểm full của AI như hai mẫu ngẫu nhiên. Trong cùng màn hình kết quả, mọi so sánh đều tính lại trên đúng 20 ca đó.</p>
+
+        <h2>5. Giấy phép ảnh</h2>
+        <p>Manifest gốc ghi nguồn và giấy phép từng ảnh. Phần lớn là CC0, CC-BY hoặc public domain, nhưng có một số ảnh mang giấy phép <strong>NC/ND</strong> hoặc chưa xác minh quyền tái phân phối. Trước khi mở công khai, cần rà lại các ca dưới đây — hoặc thay bằng ảnh tương đương có giấy phép rõ ràng.</p>
+        <div id="license-summary" class="mt-16"></div>
+        <div class="table-scroll mt-16">
+          <table class="license-table" aria-label="Các ca ảnh cần rà giấy phép">
+            <thead><tr><th>Ca</th><th>Giấy phép</th><th>Nguồn</th></tr></thead>
+            <tbody id="license-risky"></tbody>
+          </table>
+        </div>
+
+        <h2>6. Quyền riêng tư</h2>
+        <p>Quiz chỉ lưu: điểm, từng câu đúng/sai, thời gian làm bài, chế độ thi, và tên/bệnh viện <em>nếu người chơi tự nguyện nhập và đồng ý hiển thị</em>. Không thu thập email, số điện thoại, địa chỉ IP vào cơ sở dữ liệu, cookie quảng cáo hay dữ liệu bệnh nhân. Kết quả ẩn danh được dùng để tính thống kê tổng; tên chỉ xuất hiện trên bảng xếp hạng khi có đồng ý.</p>
+        <p>Client chỉ đọc một tài liệu tổng hợp đã publish (<code>public/stats</code>), không đọc toàn bộ collection kết quả. Firestore rules chặn đọc collection <code>results</code> và chỉ cho tạo bản ghi mới; cập nhật tên bị giới hạn trong các trường tên/bệnh viện/đồng ý.</p>
+
+        <h2>7. Giới hạn cần đọc kèm</h2>
+        <ul>
+          <li>Mỗi nhánh AI chỉ chạy một lần; không có lặp lại để ước lượng phương sai.</li>
+          <li>Ảnh công khai, chẩn đoán một bước, không có tiền sử hay ảnh chuỗi thời gian — khác bối cảnh phòng khám.</li>
+          <li>MedGemma 2 chạy ở 4-bit / Q4_K_M, không phải BF16 đầy đủ; Gemini chạy qua API ở độ chính xác đầy đủ.</li>
+          <li>Nhánh E và F không kiểm soát được temperature; các nhánh còn lại chạy temperature 0.</li>
+          <li>Vignette được chuyển từ câu hỏi mở sang trắc nghiệm; điểm AI lấy từ đáp án mở gốc.</li>
+          <li>Đây là quiz giáo dục, không phải công cụ chẩn đoán hay đánh giá năng lực hành nghề.</li>
+        </ul>
+
+        <h2>8. Câu hỏi thường gặp</h2>
+        <div class="faq">
+          <details>
+            <summary>Tại sao không có đáp án đúng hiện trước khi nộp?</summary>
+            <p>Để giữ tính so sánh. Nếu đáp án hiện ngay, bạn có thể học trong lúc làm và điểm không còn phản ánh lần đọc ảnh đầu tiên. Sau khi nộp, toàn bộ đáp án và phần đối chiếu từng mô hình được mở.</p>
+          </details>
+          <details>
+            <summary>Điểm của tôi có được gửi đi không?</summary>
+            <p>Khi triển khai có Firestore, điểm ẩn danh được gửi để tính thống kê. Khi chạy local hoặc chưa cấu hình Firebase, mọi thứ chỉ nằm trong <code>localStorage</code> trên thiết bị của bạn. Tên chỉ được gửi khi bạn nhập và tick đồng ý.</p>
+          </details>
+          <details>
+            <summary>Tôi có thể làm lại không?</summary>
+            <p>Có. Mỗi lần làm tạo một kết quả mới; bảng xếp hạng lấy điểm cao nhất của mỗi lần gửi. Nếu muốn so sánh công bằng với AI, hãy làm một lần mà không tra cứu.</p>
+          </details>
+          <details>
+            <summary>Vì sao có ca chỉ 3 lựa chọn?</summary>
+            <p>Nhóm thị trường Humphrey trong manifest chỉ có 3 nhóm bệnh (glaucoma ám điểm hình cung, bán manh, bình thường). Các nhóm còn lại có 4–5 nhóm bệnh; với OCT 5 nhóm, mỗi ca hiển thị đáp án đúng + 3 nhóm nhiễu.</p>
+          </details>
+          <details>
+            <summary>Dữ liệu và mã nguồn ở đâu?</summary>
+            <p>Bộ test, manifest, kết quả từng nhánh và bản thảo nằm trong repo nghiên cứu <a href="https://github.com/drthe92/medgemma2-ophthalmology-evaluation" target="_blank" rel="noopener">drthe92/medgemma2-ophthalmology-evaluation</a>. Quiz này là một static site tách riêng, không chứa dữ liệu bệnh nhân.</p>
+          </details>
+        </div>
+
+        <blockquote>Nếu bạn tìm thấy lỗi dữ liệu, đáp án sai hoặc ảnh không đúng giấy phép, hãy mở issue trong repo nghiên cứu. Đừng dùng quiz để đưa ra quyết định lâm sàng.</blockquote>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <p>Dựa trên nghiên cứu đánh giá MedGemma 2 trong nhãn khoa (bản thảo v1, 11/12/2026). Quiz phi thương mại, chỉ dùng cho giáo dục và so sánh.</p>
+        <div class="footer-links">
+          <a href="quiz.html?mode=mini">Mini test</a>
+          <a href="quiz.html?mode=full">Full test</a>
+          <a href="stats.html">Thống kê</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> MedGemma 2 Ophthalmology Evaluation</span>
+        <span>Không dùng cho chẩn đoán lâm sàng</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="firebase-config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

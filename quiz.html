@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Làm bài — Đấu với AI</title>
+  <meta name="description" content="Làm bài quiz chẩn đoán nhãn khoa và so sánh với 8 mô hình AI.">
+  <meta name="theme-color" content="#0e4d53">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e5b62'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f4efe4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23d95f43'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="quiz" class="quiz-page">
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Đấu với AI — trang chủ">
+        <span class="brand-mark" aria-hidden="true">◉</span>
+        <span>Mắt <em>·</em> AI<small>Quiz nhãn khoa</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="stats.html">Thống kê</a>
+        <a href="about.html">Phương pháp</a>
+        <a class="nav-cta" href="index.html#modes">Đổi chế độ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="quiz-main">
+    <div class="quiz-shell">
+      <section id="quiz-start" class="quiz-start" aria-live="polite"></section>
+
+      <section id="quiz-view" hidden>
+        <div class="quiz-status">
+          <div class="left">
+            <span id="quiz-mode-label" class="tag teal">Mini test</span>
+            <span id="quiz-position">Câu 1 / 20</span>
+          </div>
+          <div class="left">
+            <span class="timer" id="quiz-timer" aria-label="Thời gian đã làm">00:00</span>
+            <button class="btn btn-ghost btn-sm" id="quiz-nav" type="button" aria-label="Mở danh sách câu">Danh sách câu</button>
+            <button class="btn btn-ghost btn-sm" id="quiz-exit" type="button">Thoát</button>
+          </div>
+        </div>
+        <div class="progress" aria-hidden="true"><span id="quiz-progress" style="width:5%"></span></div>
+
+        <article class="quiz-card" aria-labelledby="question-title">
+          <div id="question-host"></div>
+          <div class="quiz-nav">
+            <button class="btn btn-outline" id="quiz-back" type="button">← Câu trước</button>
+            <p class="hint" id="quiz-hint">Chọn một đáp án để tiếp tục</p>
+            <button class="btn btn-dark" id="quiz-next" type="button">Câu tiếp →</button>
+          </div>
+        </article>
+        <p class="quiz-footnote">Đồng hồ chỉ để tham khảo. Bài làm được tự lưu trên thiết bị này.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bottom">
+      <span>© <span id="year">2026</span> MedGemma 2 Ophthalmology Evaluation</span>
+      <span>Quiz giáo dục · Không dùng cho chẩn đoán lâm sàng</span>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Xem ảnh phóng to">
+    <div class="lb-bar">
+      <span id="lightbox-caption">Ảnh ca bệnh</span>
+      <button type="button" id="lightbox-close">Đóng</button>
+    </div>
+    <img id="lightbox-img" alt="">
+  </dialog>
+
+  <dialog class="confirm nav-dialog" id="nav-dialog" aria-labelledby="nav-title">
+    <h2 id="nav-title">Danh sách câu</h2>
+    <p class="small muted">Câu đã trả lời được tô xanh. Chọn số để chuyển nhanh.</p>
+    <div class="qgrid" id="qgrid"></div>
+    <div class="confirm-actions">
+      <button class="btn btn-outline" id="nav-close" type="button">Đóng</button>
+    </div>
+  </dialog>
+
+  <dialog class="confirm" id="submit-dialog" aria-labelledby="submit-title">
+    <h2 id="submit-title">Nộp bài?</h2>
+    <p id="submit-summary">Bạn đã trả lời đủ các câu.</p>
+    <div class="confirm-actions">
+      <button class="btn btn-outline" id="submit-cancel" type="button">Xem lại</button>
+      <button class="btn btn-primary" id="submit-confirm" type="button">Nộp bài</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="firebase-config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

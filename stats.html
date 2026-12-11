@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thống kê cộng đồng — Đấu với AI</title>
+  <meta name="description" content="Thống kê điểm quiz nhãn khoa: số người đã làm, phân bố điểm, bảng xếp hạng và so sánh với 8 mô hình AI.">
+  <meta name="theme-color" content="#0e4d53">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e5b62'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f4efe4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23d95f43'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="stats">
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Đấu với AI — trang chủ">
+        <span class="brand-mark" aria-hidden="true">◉</span>
+        <span>Mắt <em>·</em> AI<small>Quiz nhãn khoa</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="stats.html" aria-current="page">Thống kê</a>
+        <a href="about.html">Phương pháp</a>
+        <a class="nav-cta" href="index.html#modes">Làm bài</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="kicker">Dữ liệu cộng đồng</p>
+        <h1>Bác sĩ so với AI</h1>
+        <p>Điểm trung bình, phân bố điểm và bảng xếp hạng của người làm quiz. Chỉ tên tự nguyện mới được hiển thị; mọi kết quả khác đều ẩn danh.</p>
+        <div class="mt-16" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          <span class="tag teal" id="data-source">Đang tải…</span>
+          <span class="tag" id="data-updated"></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap" style="padding-bottom:40px">
+      <div class="tabs" role="tablist" aria-label="Chọn chế độ">
+        <button role="tab" id="tab-mini" aria-selected="true" aria-controls="stats-panel" data-mode="mini" type="button">Mini test · 20 câu</button>
+        <button role="tab" id="tab-full" aria-selected="false" aria-controls="stats-panel" data-mode="full" type="button">Full test · 135 câu</button>
+      </div>
+
+      <div id="stats-panel" role="tabpanel" aria-labelledby="tab-mini">
+        <div class="stats-grid" id="stats-cards"></div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Phân bố điểm</h2>
+              <p>Theo phần trăm số câu đúng, chia 10 khoảng.</p>
+            </div>
+            <span class="tag" id="hist-sample"></span>
+          </div>
+          <div class="histogram" id="histogram" role="img" aria-label="Biểu đồ phân bố điểm"></div>
+          <div class="hist-labels" id="hist-labels" aria-hidden="true"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Bảng xếp hạng</h2>
+              <p>Top 10 theo điểm, ưu tiên thời gian làm bài ngắn hơn khi bằng điểm. Chỉ người đồng ý hiển thị tên.</p>
+            </div>
+          </div>
+          <div class="leaderboard" id="leaderboard"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Mốc so sánh AI</h2>
+              <p>Điểm của 8 nhánh trên đúng bộ câu hỏi của chế độ này.</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="about.html">Cách chấm điểm</a>
+          </div>
+          <div class="table-scroll">
+            <table aria-label="Điểm AI trên bộ câu hỏi">
+              <thead><tr><th>Nhánh</th><th>Mô hình</th><th class="num">Ảnh</th><th class="num">Text</th><th class="num">Tổng</th></tr></thead>
+              <tbody id="stats-ai-table"></tbody>
+            </table>
+          </div>
+          <p class="chart-note" id="stats-ai-note"></p>
+        </div>
+
+        <div class="callout mt-24">
+          <div class="icon" aria-hidden="true">i</div>
+          <div>
+            <h3>Về dữ liệu trên trang này</h3>
+            <p id="privacy-note">Khi chưa cấu hình Firestore, trang chỉ thống kê các bài đã làm trên <strong>thiết bị này</strong>. Khi triển khai công khai, số liệu đọc từ một tài liệu tổng hợp đã publish; client không đọc toàn bộ collection kết quả.</p>
+          </div>
+        </div>
+
+        <div class="mt-24" style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="index.html#modes">Làm bài để góp dữ liệu</a>
+          <a class="btn btn-outline" href="result.html" id="my-result-link" hidden>Kết quả của tôi</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <p>Thống kê chỉ dùng cho mục đích giáo dục và so sánh. Không thu thập email, số điện thoại, cookie quảng cáo hay dữ liệu bệnh nhân. Tên và bệnh viện chỉ lưu khi người chơi tự nguyện đồng ý.</p>
+        <div class="footer-links">
+          <a href="quiz.html?mode=mini">Mini test</a>
+          <a href="quiz.html?mode=full">Full test</a>
+          <a href="about.html">Phương pháp</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> MedGemma 2 Ophthalmology Evaluation · Quiz phi thương mại</span>
+        <span>Không dùng cho chẩn đoán lâm sàng</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="firebase-config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

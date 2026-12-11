@@ -1,0 +1,68 @@
+rules_version = '2';
+
+// Firestore rules cho quiz MedGemma 2.
+//
+// Nguyên tắc:
+//   - Client chỉ được TẠO một bản ghi kết quả trong /results.
+//   - Không được đọc toàn bộ /results (chỉ quản trị viên / Admin SDK đọc).
+//   - Được cập nhật đúng các trường tên/bệnh viện/đồng ý, và chỉ khi biết
+//     editToken của chính bản ghi đó (token lưu trong localStorage của người làm).
+//   - /public/{doc} được đọc công khai; chỉ Admin SDK ghi.
+//   - Không lưu email, số điện thoại, IP hay dữ liệu bệnh nhân.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function validModeTotal(d) {
+      return (d.mode == 'mini' && d.total == 20)
+          || (d.mode == 'full' && d.total == 135);
+    }
+
+    function validIdentity(d) {
+      return d.consent is bool
+        && d.name is string
+        && d.name.size() <= 40
+        && d.hospital is string
+        && d.hospital.size() <= 60
+        && (
+             (d.consent == true && d.name.size() >= 1)
+             || (d.consent == false && d.name.size() == 0 && d.hospital.size() == 0)
+           );
+    }
+
+    function validResult(d) {
+      return d.mode is string
+        && validModeTotal(d)
+        && d.score is int && d.score >= 0 && d.score <= d.total
+        && d.imageScore is int && d.imageScore >= 0 && d.imageScore <= d.imageTotal
+        && d.textScore is int && d.textScore >= 0 && d.textScore <= d.textTotal
+        && d.octScore is int && d.octScore >= 0 && d.octScore <= d.octTotal
+        && d.imageTotal is int && d.imageTotal >= 0 && d.imageTotal <= d.total
+        && d.textTotal is int && d.textTotal >= 0 && d.textTotal <= d.total
+        && d.octTotal is int && d.octTotal >= 0 && d.octTotal <= d.total
+        && d.durationSec is int && d.durationSec >= 0 && d.durationSec <= 86400
+        && d.at is string && d.at.size() <= 40
+        && d.updatedAt is string && d.updatedAt.size() <= 40
+        && d.editToken is string && d.editToken.size() >= 16 && d.editToken.size() <= 160
+        && d.answers is list && d.answers.size() == d.total
+        && validIdentity(d);
+    }
+
+    match /results/{resultId} {
+      allow create: if validResult(request.resource.data);
+      allow read: if false;
+      allow update: if request.resource.data.editToken == resource.data.editToken
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['name', 'hospital', 'consent', 'updatedAt'])
+        && validIdentity(request.resource.data)
+        && request.resource.data.updatedAt is string
+        && request.resource.data.updatedAt.size() <= 40;
+      allow delete: if false;
+    }
+
+    match /public/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}
