@@ -92,7 +92,7 @@ MODELS = [
         "id": "F",
         "short": "F",
         "name": "Gemini 4 Neon",
-        "desc": "High, chỉ chạy ca ảnh",
+        "desc": "High",
         "group": "Mô hình đa dụng",
         "color": "#b56576",
     },
@@ -106,7 +106,7 @@ SCORE_FILES = {
     "C": "medgemma2_medrag_armc_results_scored.csv",
     "D": "medgemma2_medrag_armd_results_scored.csv",
     "E": "medgemma2_medrag_arme_results_scored.csv",
-    "F": "medgemma2_medrag_armf_results_scored.csv",
+    "F": "medgemma2_medrag_armf_full135_results_scored.csv",
 }
 
 MODALITY_VI = {
@@ -282,7 +282,7 @@ def main() -> None:
             arm = model["id"]
             value = scores[arm].get(case_id)
             if value is None:
-                value = None  # arm F did not run text cases
+                value = None  # only if a score file lacks the case
             case["models"][arm] = value
             if value is not None:
                 case["modelsRan"] += 1

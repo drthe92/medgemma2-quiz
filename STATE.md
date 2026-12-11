@@ -7,7 +7,7 @@
   95/95 ảnh có mặt trong `assets/images/`), `scripts/verify_data.py` chạy OK:
   "135 ca, 95 ảnh, 40 text, 20 ca mini, đáp án và điểm AI khớp số công bố".
 - Điểm AI trong app khớp số công bố: A 67, 26B 82, B 60, B0 68, C 86, D 81,
-  E 124, F 86 (/135); mini: A 8, 26B 12, B 9, B0 8, C 11, D 9, E 20, F 13/20
+  E 124, F 126 (/135); mini: A 8, 26B 12, B 9, B0 8, C 11, D 9, E 20, F 19/20
   (F chỉ tính 14 ca ảnh).
 - `firebase-config.js` là placeholder trống (chưa có project thật);
   `firestore.rules` đã viết theo SPEC; `FIREBASE_SETUP.md` đã có.
@@ -27,3 +27,9 @@
 1. Push code lên repo `drthe92/medgemma2-quiz`, bật GitHub Pages.
 2. User test tay 20 câu mini, duyệt rồi mới mở link công khai.
 3. Tạo Firebase project riêng → điền config → chạy rebuild_stats → leaderboard chạy thật.
+
+## Cập nhật 12/12/2026 ~00:10 ICT — Arm F đủ 135 ca (Neon 126/135)
+- Neon chạy bổ sung 40 ca text tối 11/12 (MCQ 30/30, vignette 10/10 chấm tay): F nay đủ 135 ca, tổng 126/135 (93,3%), mini 19/20 (ảnh 13/14, text 6/6).
+- Đổi:  mới (nguồn điểm F cho builder);  (F dùng CSV full135, desc bỏ chỉ chạy ca ảnh);  (kỳ vọng F full 86/40/126, mini 13/6/19); , , , ,  (bỏ ghi chú F chỉ chạy ảnh).
+- Kiểm chứng:  +  → PASS (OK: 135 ca, 95 ảnh, 40 text, 20 ca mini, đáp án và điểm AI khớp số công bố.).
+- GitHub Pages đã live từ 11/12 23:31 ICT (https://drthe92.github.io/medgemma2-quiz/).

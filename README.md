@@ -163,7 +163,7 @@ Chạy lại script này định kỳ (cron, Cloud Scheduler, thủ công) sau m
 - **MCQ:** đúng khi chọn đúng chữ cái đáp án gốc; thứ tự lựa chọn giữ nguyên bản nghiên cứu.
 - **Vignette:** bản gốc là câu hỏi mở, được chuyển thành 4 lựa chọn kết hợp chẩn đoán + xử trí. Điểm AI vẫn lấy từ chấm đáp án mở gốc.
 - **Điểm AI:** đọc từ `*_scored.csv`, không chấm lại theo 4 lựa chọn. Vì vậy đây là so sánh trên cùng ca bệnh, không phải cùng định dạng câu hỏi.
-- **Nhánh F (Gemini 4 Neon):** chỉ chạy 95 ca ảnh, không chạy 40 ca text. Khi hiển thị full test, F chỉ có điểm ảnh và không được xếp hạng tổng với các nhánh chạy đủ 135 ca.
+- **Nhánh F (Gemini 4 Neon):** chạy đủ 135 ca — ảnh 86/95, text 40/40 (chạy bổ sung 40 ca text ngày 11/12/2026), tổng **126/135 (93,3%)**, cao nhất danh nghĩa.
 
 Điểm tham chiếu full test:
 
@@ -176,7 +176,7 @@ Chạy lại script này định kỳ (cron, Cloud Scheduler, thủ công) sau m
 | C | DeepSeek + MED-RAG | 48 | 38 | 86 |
 | D | DeepSeek | 41 | 40 | 81 |
 | E | Gemini 4 Hydrogen High | 84 | 40 | 124 |
-| F | Gemini 4 Neon High | 86 | — | 86/95 ảnh |
+| F | Gemini 4 Neon High | 86 | 40 | 126/135 |
 
 Mini test tái tính trên đúng 20 ca: A 8/20, 26B 12/20, B 9/20, B0 8/20, C 11/20, D 9/20, E 20/20, F 13/14 ca ảnh.
 

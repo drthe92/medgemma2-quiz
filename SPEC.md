@@ -16,7 +16,7 @@ Web app để bác sĩ nhãn khoa làm bài thi chẩn đoán hình ảnh/lâm s
 - Manifest: `phase2/phase2_manifest.csv` (case_id, modality, disease_class, ground_truth, source, citation, license).
 - Ảnh gốc: Kaggle dataset `ngohuuthe/medgemma2-phase2-images` (public, SHA-256 95/95 đã kiểm chứng) hoặc `phase2/images/`.
 - Câu hỏi + đáp án MCQ/vignette: trích từ source chạy Phase 2 trong repo (`phase2/phase2_cases.py`, `phase2/mcq_vignettes_draft.md`, notebooks). Mỗi ca ảnh: 4 lựa chọn = các disease_class của modality đó.
-- Kết quả AI từng ca của 8 arms (để so sánh trên đúng cùng bộ câu): các file `*_scored.csv` — E4B `phase2/results/medgemma2_e4b_colab_frozen_results_scored.csv`, 26B `phase2-26b/results/v9/..._v9_results_scored.csv`, B/B0/C/D/E/F trong `phase2-medrag/results/`. Arm F chỉ có 95 ca ảnh (không chạy text) — khi so sánh full test 135 câu, F chỉ so trên 95 ca ảnh, ghi rõ.
+- Kết quả AI từng ca của 8 arms (để so sánh trên đúng cùng bộ câu): các file `*_scored.csv` — E4B `phase2/results/medgemma2_e4b_colab_frozen_results_scored.csv`, 26B `phase2-26b/results/v9/..._v9_results_scored.csv`, B/B0/C/D/E/F trong `phase2-medrag/results/`. Arm F ban đầu chỉ có 95 ca ảnh; đã chạy bổ sung 40 ca text ngày 11/12/2026 — nay đủ 135 ca (126/135).
 - Mini-20 đã chọn: `quiz-mini20-selection.json` (kèm số model đúng từng ca).
 
 ## Tính năng
