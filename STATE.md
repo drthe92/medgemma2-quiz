@@ -8,7 +8,7 @@
   "135 ca, 95 ảnh, 40 text, 20 ca mini, đáp án và điểm AI khớp số công bố".
 - Điểm AI trong app khớp số công bố: A 67, 26B 82, B 60, B0 68, C 86, D 81,
   E 124, F 126 (/135); mini: A 8, 26B 12, B 9, B0 8, C 11, D 9, E 20, F 19/20
-  (F chỉ tính 14 ca ảnh).
+ .
 - `firebase-config.js` là placeholder trống (chưa có project thật);
   `firestore.rules` đã viết theo SPEC; `FIREBASE_SETUP.md` đã có.
 - HTTP server + curl: 200 cho các trang chính và dữ liệu.
