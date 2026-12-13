@@ -33,3 +33,8 @@
 - Đổi:  mới (nguồn điểm F cho builder);  (F dùng CSV full135, desc bỏ chỉ chạy ca ảnh);  (kỳ vọng F full 86/40/126, mini 13/6/19); , , , ,  (bỏ ghi chú F chỉ chạy ảnh).
 - Kiểm chứng:  +  → PASS (OK: 135 ca, 95 ảnh, 40 text, 20 ca mini, đáp án và điểm AI khớp số công bố.).
 - GitHub Pages đã live từ 11/12 23:31 ICT (https://drthe92.github.io/medgemma2-quiz/).
+
+## Cập nhật 13/12/2026 — Thêm nhánh G GPT-6.3 Astra (133/135)
+- Astra chạy 12–13/12/2026 trên đủ 135 ca: ảnh 93/95, MCQ 30/30, vignette 10/10 (chấm tay), tổng 133/135 — dẫn đầu; mini 20/20. Chỉ sai fundus_amd_05, vf_glaucoma_07.
+- Đổi: data/astra_arm_g_results_scored.csv mới (vignette điền scored_correct=True theo chấm tay); build_data.py thêm model G; verify_data.py kỳ vọng G full 93/40/133, mini 14/6/20; index/about/quiz/result/stats/README/SPEC đổi 8 → 9 mô hình/nhánh.
+- Kiểm chứng: build_data.py + verify_data.py → PASS (OK: 135 ca, 95 ảnh, 40 text, 20 ca mini, đáp án và điểm AI khớp số công bố.).

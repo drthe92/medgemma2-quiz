@@ -1,0 +1,356 @@
+case_id,modality,disease_class,ground_truth,extracted,scored_correct,latency_s,answer
+oct_amd,OCT,AMD,AMD,AMD,True,3.8,"DIAGNOSIS: AMD
+KEY FINDINGS: Multiple small, irregular elevations of the retinal pigment epithelium consistent with drusen. The foveal contour is preserved without obvious intraretinal or subretinal fluid.
+CONFIDENCE: high"
+oct_amd_02,OCT,AMD,AMD,AMD,True,4.2,"DIAGNOSIS: AMD
+KEY FINDINGS: Subtle irregularities and small focal elevations of the retinal pigment epithelium consistent with drusen. Preserved foveal contour without obvious intraretinal or subretinal fluid.
+CONFIDENCE: medium"
+oct_amd_03,OCT,AMD,AMD,AMD,True,3.6,"DIAGNOSIS: AMD
+KEY FINDINGS: Irregular retinal pigment epithelium with multiple drusenoid elevations and focal hyperreflective deposits. There is associated disruption of the outer retinal layers.
+CONFIDENCE: high"
+oct_amd_04,OCT,AMD,AMD,AMD,True,4.6,"DIAGNOSIS: AMD
+KEY FINDINGS: Irregular retinal pigment epithelium with focal elevations and subretinal hyperreflective material. A small pocket of subretinal fluid is visible to the left of the fovea.
+CONFIDENCE: high"
+oct_amd_05,OCT,AMD,AMD,AMD,True,4.5,"DIAGNOSIS: AMD
+KEY FINDINGS: Multiple irregular, dome-shaped elevations of the retinal pigment epithelium consistent with drusen, with focal disruption of the overlying outer retinal layers. The foveal contour is relatively preserved.
+CONFIDENCE: high"
+oct_amd_06,OCT,AMD,AMD,AMD,True,4.0,"DIAGNOSIS: AMD
+KEY FINDINGS: Irregular retinal pigment epithelium with multiple focal elevations, disruption of the outer retinal layers, and areas of increased choroidal transmission.
+CONFIDENCE: medium"
+oct_amd_07,OCT,AMD,AMD,AMD,True,3.6,"DIAGNOSIS: AMD
+KEY FINDINGS: Irregular retinal pigment epithelium with multiple small drusenoid elevations and focal outer retinal disruption. No obvious intraretinal cystoid fluid.
+CONFIDENCE: high"
+oct_amd_08,OCT,AMD,AMD,AMD,True,4.0,"DIAGNOSIS: AMD
+KEY FINDINGS: Focal pigment epithelial detachment with adjacent subretinal fluid and irregular hyperreflective deposits at the retinal pigment epithelium. Focal vitreomacular traction is also visible.
+CONFIDENCE: high"
+oct_amd_09,OCT,AMD,AMD,AMD,True,4.0,"DIAGNOSIS: AMD
+KEY FINDINGS: Irregular retinal pigment epithelium with multiple drusenoid elevations, outer retinal thinning, and focal choroidal hypertransmission.
+CONFIDENCE: high"
+oct_amd_10,OCT,AMD,AMD,AMD,True,5.0,"DIAGNOSIS: AMD
+KEY FINDINGS: Multiple irregular, dome-shaped elevations of the retinal pigment epithelium consistent with drusen. The foveal contour is preserved without obvious intraretinal or subretinal fluid.
+CONFIDENCE: high"
+oct_normal,OCT,Normal,Normal,Normal,True,4.5,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved foveal contour and retinal layer architecture with an intact retinal pigment epithelium. No intraretinal or subretinal fluid, drusen, or epiretinal membrane is evident.
+CONFIDENCE: high"
+oct_normal_02,OCT,Normal,Normal,Normal,True,4.0,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved foveal depression with intact retinal architecture and a continuous retinal pigment epithelium band. No intraretinal or subretinal fluid, drusen, or tractional changes are visible.
+CONFIDENCE: high"
+oct_normal_03,OCT,Normal,Normal,Normal,True,4.8,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved foveal depression with normal retinal layer architecture and intact outer retinal bands. No intraretinal or subretinal fluid, drusen, or epiretinal membrane.
+CONFIDENCE: high"
+oct_normal_04,OCT,Normal,Normal,Normal,True,3.4,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved foveal contour and intact retinal layer architecture. No intraretinal or subretinal fluid, drusen, or epiretinal membrane visible.
+CONFIDENCE: high"
+oct_normal_05,OCT,Normal,Normal,Normal,True,4.0,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved foveal depression with intact retinal layer architecture and a continuous retinal pigment epithelium. No intraretinal or subretinal fluid, drusen, or epiretinal membrane is evident.
+CONFIDENCE: high"
+oct_normal_06,OCT,Normal,Normal,Normal,True,6.5,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved foveal depression and normal retinal layer architecture with an intact retinal pigment epithelium. No intraretinal or subretinal fluid, drusen, or epiretinal membrane is evident.
+CONFIDENCE: high"
+oct_normal_07,OCT,Normal,Normal,Normal,True,4.1,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved foveal depression with intact retinal layer architecture and a smooth retinal pigment epithelium. No intraretinal or subretinal fluid, drusen, or epiretinal membrane is evident.
+CONFIDENCE: high"
+oct_normal_08,OCT,Normal,Normal,Normal,True,5.1,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved foveal contour and intact retinal layer architecture. No intraretinal or subretinal fluid, drusen, or epiretinal membrane is visible.
+CONFIDENCE: high"
+oct_normal_09,OCT,Normal,Normal,Normal,True,3.7,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved foveal depression and normal retinal layer architecture with an intact retinal pigment epithelium. No intraretinal or subretinal fluid, drusen, or epiretinal membrane.
+CONFIDENCE: high"
+oct_dme_01,OCT,DME,DME,DME,True,4.0,"DIAGNOSIS: DME
+KEY FINDINGS: Parafoveal retinal thickening with multiple hyporeflective intraretinal cystoid spaces and scattered hyperreflective foci. The underlying RPE band remains relatively intact.
+CONFIDENCE: medium"
+oct_dme_02,OCT,DME,DME,DME,True,4.0,"DIAGNOSIS: DME
+KEY FINDINGS: Marked macular thickening with a large central intraretinal cystoid space and multiple smaller adjacent cysts. Hyperreflective intraretinal deposits with posterior shadowing are consistent with hard exudates.
+CONFIDENCE: high"
+oct_dme_03,OCT,DME,DME,DME,True,4.1,"DIAGNOSIS: DME
+KEY FINDINGS: Central macular thickening with multiple hyporeflective intraretinal cystoid spaces, including a large central cyst, and loss of the normal foveal depression. Scattered intraretinal hyperreflective foci are present.
+CONFIDENCE: high"
+oct_dme_04,OCT,DME,DME,DME,True,4.1,"DIAGNOSIS: DME
+KEY FINDINGS: Diffuse retinal thickening with multiple hyporeflective intraretinal cystoid spaces and scattered hyperreflective foci. The normal foveal contour is distorted.
+CONFIDENCE: high"
+oct_dme_05,OCT,DME,DME,DME,True,6.9,"DIAGNOSIS: DME
+KEY FINDINGS: Macular thickening with multiple large intraretinal cystoid spaces and numerous hyperreflective intraretinal deposits with posterior shadowing, consistent with hard exudates.
+CONFIDENCE: high"
+oct_dme_06,OCT,DME,DME,DME,True,3.7,"DIAGNOSIS: DME
+KEY FINDINGS: Mild parafoveal retinal thickening with small intraretinal hyporeflective cystic spaces and scattered hyperreflective foci. The central foveal depression remains preserved.
+CONFIDENCE: medium"
+oct_dme_07,OCT,DME,DME,DME,True,5.8,"DIAGNOSIS: DME
+KEY FINDINGS: Mild parafoveal retinal thickening with small intraretinal hyporeflective cystic spaces and slight irregularity of the foveal contour. The retinal pigment epithelium remains largely intact.
+CONFIDENCE: medium"
+oct_dme_08,OCT,DME,DME,DME,True,4.5,"DIAGNOSIS: DME
+KEY FINDINGS: Marked macular thickening with multiple hyporeflective intraretinal cystoid spaces, including large central cysts and smaller parafoveal cysts. The normal foveal depression is lost.
+CONFIDENCE: high"
+oct_erm_01,OCT,ERM,ERM,ERM,True,4.2,"DIAGNOSIS: ERM
+KEY FINDINGS: A thin hyperreflective membrane overlies the inner retinal surface with mild retinal wrinkling and distortion of the foveal contour. The outer retinal layers remain relatively preserved.
+CONFIDENCE: high"
+oct_erm_02,OCT,ERM,ERM,ERM,True,4.6,"DIAGNOSIS: ERM
+KEY FINDINGS: Thin hyperreflective membrane along the inner retinal surface with subtle retinal surface wrinkling and mild distortion of the foveal contour. No intraretinal or subretinal fluid.
+CONFIDENCE: medium"
+oct_erm_03,OCT,ERM,ERM,ERM,True,5.0,"DIAGNOSIS: ERM
+KEY FINDINGS: Thin hyperreflective membrane along the inner retinal surface with subtle retinal surface irregularity. The foveal depression is preserved, without significant intraretinal or subretinal fluid.
+CONFIDENCE: medium"
+oct_erm_04,OCT,ERM,ERM,ERM,True,5.8,"DIAGNOSIS: ERM
+KEY FINDINGS: Thin hyperreflective membrane along the inner retinal surface with subtle surface wrinkling. The foveal depression is preserved without intraretinal or subretinal fluid.
+CONFIDENCE: medium"
+oct_rvo_01,OCT,RVO,RVO,RVO,True,5.9,"DIAGNOSIS: RVO
+KEY FINDINGS: Marked asymmetric retinal thickening with large intraretinal cystoid spaces and subretinal fluid. Scattered hyperreflective foci and pronounced distortion of the foveal architecture are present.
+CONFIDENCE: medium"
+oct_rvo_02,OCT,RVO,RVO,RVO,True,5.6,"DIAGNOSIS: RVO
+KEY FINDINGS: Asymmetric retinal thickness with sectoral inner retinal thinning and loss of normal laminar definition on the right side of the fovea. The outer retinal bands remain relatively preserved.
+CONFIDENCE: medium"
+oct_rvo_03,OCT,RVO,RVO,RVO,True,8.0,"DIAGNOSIS: RVO
+KEY FINDINGS: Marked asymmetric retinal thickening with multiple large hyporeflective intraretinal cystoid spaces separated by thin septa. The contralateral portion of the scan shows relatively preserved retinal architecture.
+CONFIDENCE: medium"
+oct_rvo_04,OCT,RVO,RVO,RVO,True,5.8,"DIAGNOSIS: RVO
+KEY FINDINGS: Marked asymmetric retinal thickening with large, confluent intraretinal cystoid spaces and subretinal fluid. Scattered hyperreflective foci and posterior shadowing are present.
+CONFIDENCE: medium"
+cornea_fungal,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",Fungal,True,5.1,"DIAGNOSIS: Fungal keratitis
+KEY FINDINGS: Central gray-white corneal infiltrate with irregular, feathery margins, surrounding stromal haze, and marked conjunctival injection. Accompanying culture plates show cottony fungal colonies.
+CONFIDENCE: high"
+cornea_fungal_02,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (fulminant Fusarium, culture-positive)",Fungal,True,6.5,"DIAGNOSIS: Fungal keratitis
+KEY FINDINGS: Dense, multifocal white corneal stromal infiltrates with irregular, feathery margins and surrounding stromal haze. A prominent inferior hypopyon and conjunctival injection are present.
+CONFIDENCE: medium"
+cornea_fungal_03,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (fulminant Fusarium, later timepoint)",Fungal,True,5.0,"DIAGNOSIS: Fungal keratitis
+KEY FINDINGS: Dense yellow-white corneal stromal infiltrate with irregular, feathery margins and adjacent satellite opacities. Prominent inferior hypopyon and marked conjunctival injection.
+CONFIDENCE: medium"
+cornea_fungal_04,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis (Aspergillus),Fungal,True,91.9,"DIAGNOSIS: Fungal keratitis
+KEY FINDINGS: Dense yellow-white central corneal stromal infiltrate with irregular, fluffy margins and surrounding corneal haze. Inferior hypopyon and marked circumlimbal conjunctival injection are present.
+CONFIDENCE: medium"
+cornea_fungal_05,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (fulminant Fusarium, severe)",Fungal,True,14.7,"DIAGNOSIS: Fungal keratitis
+KEY FINDINGS: Extensive dense yellow-white corneal infiltrate obscuring the iris and pupil, with irregular peripheral margins. Marked conjunctival injection and yellow discharge are present.
+CONFIDENCE: low"
+cornea_fungal_06,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis,Fungal,True,6.9,"DIAGNOSIS: Fungal keratitis
+KEY FINDINGS: Irregular gray-white stromal infiltrate with indistinct, feathery margins and surrounding corneal haze. Fluorescein staining reveals a large irregular epithelial defect with marked conjunctival injection.
+CONFIDENCE: medium"
+cornea_fungal_07,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis (Aspergillus sp.),Fungal,True,6.7,"DIAGNOSIS: Fungal keratitis
+KEY FINDINGS: Dense gray-white corneal stromal infiltrates with irregular, feathery margins and surrounding corneal haze. Marked conjunctival injection and inferior hypopyon are visible.
+CONFIDENCE: medium"
+cornea_fungal_08,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis (Candida parapsilosis),Fungal,True,5.8,"DIAGNOSIS: Fungal keratitis
+KEY FINDINGS: Dense, yellowish-white paracentral corneal infiltrate with irregular, slightly feathery margins and surrounding stromal haze.
+CONFIDENCE: medium"
+cornea_bacterial_01,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (Gram-negative rod),Bacterial,True,15.3,"DIAGNOSIS: Bacterial keratitis
+KEY FINDINGS: Large, dense white central corneal infiltrate with irregular ulceration, extensive surrounding stromal haze, and marked conjunctival injection.
+CONFIDENCE: medium"
+cornea_bacterial_02,Corneal ulcer (slit-lamp),Bacterial,"Bacterial keratitis (Mycobacterium chelonae, in PK graft)",Bacterial,True,6.6,"DIAGNOSIS: Bacterial keratitis
+KEY FINDINGS: Focal whitish stromal infiltrate in the inferior paracentral cornea with surrounding corneal haze and conjunctival injection. Multiple interrupted corneal graft sutures are visible.
+CONFIDENCE: medium"
+cornea_bacterial_03,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis,Bacterial,True,26.8,"DIAGNOSIS: Bacterial keratitis
+KEY FINDINGS: Focal inferior paracentral corneal ulcer with dense stromal infiltrate and bright fluorescein uptake. Surrounding corneal haze and conjunctival injection are present.
+CONFIDENCE: medium"
+cornea_bacterial_04,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (infective keratitis),Bacterial,True,8.8,"DIAGNOSIS: Bacterial keratitis
+KEY FINDINGS: Irregular paracentral corneal epithelial defect with green fluorescein staining, surrounding stromal haze, and inferior gray-white corneal opacity. Conjunctival injection is present.
+CONFIDENCE: medium"
+cornea_bacterial_05,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (Pseudomonas aeruginosa),Bacterial,True,8.2,"DIAGNOSIS: Bacterial keratitis
+KEY FINDINGS: Dense, rounded, white stromal infiltrate with relatively well-defined margins and surrounding corneal haze. Conjunctival injection is visible.
+CONFIDENCE: medium"
+cornea_bacterial_06,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (Pseudomonas aeruginosa),Bacterial,True,7.2,"DIAGNOSIS: Bacterial keratitis
+KEY FINDINGS: Dense, focal yellow-white corneal stromal infiltrates with relatively well-defined margins and surrounding corneal haze. Conjunctival hyperemia is present.
+CONFIDENCE: medium"
+cornea_bacterial_07,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (mixed organisms),Bacterial,True,43.8,"DIAGNOSIS: Bacterial keratitis
+KEY FINDINGS: Dense, confluent white-yellow suppurative corneal infiltrates with surrounding stromal edema and marked conjunctival injection. Extensive corneal opacification and inferior hypopyon are visible in several panels.
+CONFIDENCE: high"
+cornea_herpes,Corneal ulcer (slit-lamp),Herpes,Herpes simplex dendritic corneal ulcer,Herpes,True,7.7,"DIAGNOSIS: Herpes simplex keratitis
+KEY FINDINGS: Bright fluorescein-staining dendritic epithelial ulcer with branching linear extensions and terminal bulbs in the superior cornea.
+CONFIDENCE: high"
+cornea_herpes_02,Corneal ulcer (slit-lamp),Herpes,Herpes simplex geographic corneal ulcer,Herpes,True,6.5,"DIAGNOSIS: Herpes simplex keratitis
+KEY FINDINGS: Fluorescein staining reveals irregular geographic epithelial defects with branching, scalloped margins, predominantly in the superior peripheral cornea. Associated conjunctival injection is visible.
+CONFIDENCE: medium"
+cornea_herpes_03,Corneal ulcer (slit-lamp),Herpes,Herpes simplex epithelial keratitis (dendritic),Herpes,True,47.0,"DIAGNOSIS: Herpes simplex keratitis
+KEY FINDINGS: Multiple branching dendritic corneal epithelial lesions with bright green fluorescein uptake and bulbous terminal ends under cobalt blue illumination.
+CONFIDENCE: high"
+cornea_herpes_04,Corneal ulcer (slit-lamp),Herpes,Herpes simplex epithelial keratitis (dendritic),Herpes,True,5.0,"DIAGNOSIS: Herpes simplex keratitis
+KEY FINDINGS: Multiple branching, dendritic corneal epithelial defects with bright green fluorescein staining and focal terminal bulbous expansions.
+CONFIDENCE: high"
+cornea_herpes_05,Corneal ulcer (slit-lamp),Herpes,"Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive)",Herpes,True,41.0,"DIAGNOSIS: Herpes simplex keratitis
+KEY FINDINGS: Bright fluorescein staining reveals irregular, branching dendritiform epithelial defects with bulbous terminal ends in the central cornea.
+CONFIDENCE: high"
+cornea_herpes_06,Corneal ulcer (slit-lamp),Herpes,"Herpes simplex keratitis (dendritic lesions, 4 patients)",Herpes,True,7.1,"DIAGNOSIS: Herpes simplex keratitis
+KEY FINDINGS: Fluorescein staining reveals branching dendritic corneal epithelial defects with characteristic terminal bulbs. The lesions exhibit bright green fluorescence under cobalt blue illumination.
+CONFIDENCE: high"
+cornea_normal_01,Corneal ulcer (slit-lamp),Normal,Normal cornea,Normal,True,11.3,"DIAGNOSIS: Normal cornea
+KEY FINDINGS: Both corneas appear clear and transparent, with well-defined underlying iris details. No visible corneal infiltrates, ulceration, dendritic lesions, or stromal edema.
+CONFIDENCE: high"
+fundus_normal,Fundus photo,Normal,Normal retina,Normal,True,11.1,"DIAGNOSIS: Normal
+KEY FINDINGS: Normal-appearing macula and retinal vasculature without visible hemorrhages, microaneurysms, exudates, or drusen. The optic disc is partially obscured by the image border.
+CONFIDENCE: medium"
+fundus_normal_02,Fundus photo,Normal,Normal fundus (right eye),Normal,True,25.4,"DIAGNOSIS: Normal
+KEY FINDINGS: The optic disc has well-defined margins and a preserved neuroretinal rim. The macula and retinal vasculature appear normal, without evident hemorrhages, microaneurysms, exudates, or macular drusen.
+CONFIDENCE: high"
+fundus_normal_03,Fundus photo,Normal,Normal fundus (left eye),Normal,True,15.3,"DIAGNOSIS: Normal
+KEY FINDINGS: The macula and retinal vasculature appear normal, with no visible hemorrhages, microaneurysms, exudates, or drusen. The optic disc shows no obvious pathological cupping or neuroretinal rim thinning.
+CONFIDENCE: high"
+fundus_normal_04,Fundus photo,Normal,Normal fundus,Normal,True,15.0,"DIAGNOSIS: Normal
+KEY FINDINGS: The optic disc has well-defined margins with a preserved neuroretinal rim. The macula and retinal vessels appear unremarkable, without definite hemorrhages, hard exudates, or drusen.
+CONFIDENCE: medium"
+fundus_normal_05,Fundus photo,Normal,Normal fundus,Normal,True,17.1,"DIAGNOSIS: Normal
+KEY FINDINGS: The optic disc has well-defined margins without apparent pathological cupping. Retinal vessels and macula appear unremarkable, with no visible hemorrhages, exudates, or drusen.
+CONFIDENCE: high"
+fundus_normal_06,Fundus photo,Normal,"Normal fundus (healthy myopic female, 22y, OD)",Normal,True,22.8,"DIAGNOSIS: Normal
+KEY FINDINGS: The macula and retinal vasculature appear unremarkable, with no visible hemorrhages, exudates, or significant drusen. The optic disc has a distinct margin and preserved neuroretinal rim.
+CONFIDENCE: medium"
+fundus_normal_07,Fundus photo,Normal,"Normal fundus (healthy myopic male, 23y, OS)",Normal,True,16.5,"DIAGNOSIS: Normal
+KEY FINDINGS: Well-defined optic disc with preserved neuroretinal rim, normal retinal vasculature, and intact foveal reflex. No visible hemorrhages, microaneurysms, exudates, or drusen.
+CONFIDENCE: high"
+fundus_normal_08,Fundus photo,Normal,"Normal fundus (healthy myopic male, 23y, OD)",Normal,True,18.6,"DIAGNOSIS: Normal
+KEY FINDINGS: The optic disc has well-defined margins with no obvious pathological cupping. The macula and retinal vasculature appear normal, with no visible hemorrhages, exudates, microaneurysms, or drusen.
+CONFIDENCE: high"
+fundus_dr_01,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (NPDR, dot-blot haemorrhages)",Diabetic retinopathy,True,4.2,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: Scattered small red dots consistent with microaneurysms and dot hemorrhages are visible in the posterior retina. No obvious neovascularization is present.
+CONFIDENCE: medium"
+fundus_dr_02,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (PDR, proliferative)",Diabetic retinopathy,True,8.1,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: Extensive fine, irregular neovascularization over and around the optic disc, with scattered retinal hemorrhages and prominent cotton-wool spots superiorly and inferiorly.
+CONFIDENCE: high"
+fundus_dr_03,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (PDR, post scatter laser)",Diabetic retinopathy,True,8.7,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: Multiple retinal microaneurysms, dot-and-blot hemorrhages, and abnormal tortuous retinal vessels. Extensive peripheral panretinal photocoagulation scars are visible.
+CONFIDENCE: high"
+fundus_dr_04,Fundus photo,Diabetic retinopathy,Diabetic retinopathy (post focal laser),Diabetic retinopathy,True,8.6,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: Extensive yellow-white hard exudates in a circinate pattern involving the macula, with scattered dot-blot retinal hemorrhages and microaneurysms.
+CONFIDENCE: high"
+fundus_dr_05,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (hard exudates, microaneurysms)",Diabetic retinopathy,True,9.1,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: Clusters of bright yellow hard exudates superior to the macula, with scattered microaneurysms and small dot-blot retinal hemorrhages.
+CONFIDENCE: high"
+fundus_dr_06,Fundus photo,Diabetic retinopathy,Diabetic retinopathy (diabetic macular edema),Diabetic retinopathy,True,5.5,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: Numerous bright yellow hard exudates arranged in a circinate pattern around the macula, with scattered intraretinal hemorrhages and microaneurysms.
+CONFIDENCE: high"
+fundus_dr_07,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (diabetic macular edema, circinate exudates)",Diabetic retinopathy,True,21.8,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: Extensive yellow hard exudates in a circinate pattern around the macula, with scattered microaneurysms and dot-blot retinal hemorrhages.
+CONFIDENCE: high"
+fundus_amd_01,Fundus photo,AMD,"AMD (intermediate, medium-large drusen)",AMD,True,10.6,"DIAGNOSIS: AMD
+KEY FINDINGS: Numerous yellow-white drusen of varying sizes throughout the macula and posterior pole, with areas of confluence and central pigmentary changes.
+CONFIDENCE: high"
+fundus_amd_02,Fundus photo,AMD,AMD (drusen + central pigmentary change/atrophy),AMD,True,17.9,"DIAGNOSIS: AMD
+KEY FINDINGS: Numerous soft, confluent yellow-white drusen throughout the macula with prominent central retinal pigment epithelial mottling, hyperpigmentation, and areas of atrophy.
+CONFIDENCE: high"
+fundus_amd_03,Fundus photo,AMD,"AMD (geographic atrophy, advanced dry AMD)",AMD,True,12.8,"DIAGNOSIS: AMD
+KEY FINDINGS: Extensive macular retinal pigment epithelial atrophy with pigmentary mottling, scattered yellowish drusen, and prominent underlying choroidal vessels.
+CONFIDENCE: high"
+fundus_amd_04,Fundus photo,AMD,"AMD (soft drusen, extensive confluent)",AMD,True,21.4,"DIAGNOSIS: AMD
+KEY FINDINGS: Multiple large, yellowish, soft confluent drusen scattered throughout the macular region with associated retinal pigment epithelial mottling and focal hyperpigmentation.
+CONFIDENCE: high"
+fundus_amd_05,Fundus photo,AMD,AMD (perimacular RPE disturbance),Normal,False,39.5,"DIAGNOSIS: Normal
+KEY FINDINGS: Preserved macular pigmentation with prominent retinal surface reflexes. No definite drusen, retinal hemorrhages, hard exudates, or abnormal optic disc cupping.
+CONFIDENCE: medium"
+fundus_glaucoma_01,Fundus photo,Glaucoma,Glaucoma (advanced glaucomatous cupping),Glaucoma,True,11.0,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: Marked optic disc cupping with an estimated vertical cup-to-disc ratio of 0.9 and severe neuroretinal rim thinning. Retinal vessels show sharp angulation at the cup margin.
+CONFIDENCE: high"
+fundus_glaucoma_02,Fundus photo,Glaucoma,"Glaucoma (glaucomatous optic nerve head, pseudoexfoliation)",Glaucoma,True,10.7,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: Enlarged optic cup with increased vertical cup-to-disc ratio and thinning of the neuroretinal rim. Peripapillary atrophy is also visible.
+CONFIDENCE: high"
+fundus_glaucoma_03,Fundus photo,Glaucoma,"Glaucoma (advanced near-total cupping, RE + LE)",Glaucoma,True,7.3,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: Both optic discs show marked cupping with increased cup-to-disc ratios and thinning of the neuroretinal rims. Nasal displacement of the retinal vessels is evident.
+CONFIDENCE: high"
+fundus_glaucoma_04,Fundus photo,Glaucoma,"Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss)",Glaucoma,True,4.4,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: Enlarged optic disc cup with focal superotemporal neuroretinal rim thinning and an adjacent wedge-shaped retinal nerve fiber layer defect.
+CONFIDENCE: high"
+fundus_glaucoma_05,Fundus photo,Glaucoma,"Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55)",Glaucoma,True,7.5,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: Enlarged optic cup with thinning of the neuroretinal rim and nasal displacement of the retinal vessels. No visible retinal hemorrhages, exudates, or macular drusen.
+CONFIDENCE: medium"
+vf_glaucoma,Visual field (Humphrey),Glaucoma arcuate,"Glaucoma - superior arcuate scotoma (POAG, left eye)",Glaucoma arcuate,True,13.1,"DIAGNOSIS: Glaucoma arcuate defect
+KEY FINDINGS: Superior arcuate scotoma with dense nasal depression respecting the horizontal meridian. The inferior visual field is relatively preserved.
+CONFIDENCE: high"
+vf_glaucoma_02,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - superior arcuate scotoma (grayscale map),Glaucoma arcuate,True,5.1,"DIAGNOSIS: Glaucoma arcuate defect
+KEY FINDINGS: Superior arcuate field loss extending from the blind spot toward the nasal horizontal meridian, with a prominent nasal step. Central fixation and the inferior visual field are relatively preserved.
+CONFIDENCE: high"
+vf_glaucoma_03,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - superior arcuate defect (grayscale + pattern deviation),Glaucoma arcuate,True,8.0,"DIAGNOSIS: Glaucoma arcuate defect
+KEY FINDINGS: Dense superior arcuate defect extending from the blind spot toward the nasal field, respecting the horizontal meridian. The pattern deviation plot shows clustered significant superior field depression with relative preservation of the inferior field.
+CONFIDENCE: high"
+vf_glaucoma_04,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - inferior arcuate defect (grayscale map),Glaucoma arcuate,True,8.4,"DIAGNOSIS: Glaucoma arcuate defect
+KEY FINDINGS: Dense inferior arcuate defect extending from the blind spot into the nasal field, respecting the horizontal meridian. The superior visual field is relatively preserved.
+CONFIDENCE: high"
+vf_glaucoma_05,Visual field (Humphrey),Glaucoma arcuate,"Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma)",Glaucoma arcuate,True,9.9,"DIAGNOSIS: Glaucoma arcuate defect
+KEY FINDINGS: Superior nasal arcuate depression forming a nasal step that respects the horizontal meridian. Central fixation and the inferior visual field are relatively preserved.
+CONFIDENCE: high"
+vf_glaucoma_06,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - superior arcuate scotoma + nasal step (right eye),Glaucoma arcuate,True,11.3,"DIAGNOSIS: Glaucoma arcuate defect
+KEY FINDINGS: Dense inferior arcuate defect in the left eye and superior arcuate defect in the right eye, predominantly respecting the horizontal meridian. Central fixation is relatively preserved bilaterally.
+CONFIDENCE: high"
+vf_glaucoma_07,Visual field (Humphrey),Glaucoma arcuate,"Glaucoma - superior arcuate defect (left eye, terminal glaucoma)",Hemianopia,False,7.7,"DIAGNOSIS: Homonymous hemianopia
+KEY FINDINGS: Dense right hemifield loss in both eyes respecting the vertical meridian, involving the temporal field of OD and nasal field of OS. Additional visual field depression is present in OD.
+CONFIDENCE: high"
+vf_normal_01,Visual field (Humphrey),Normal,"Normal visual field (right eye, grayscale)",Normal,True,9.2,"DIAGNOSIS: Normal visual field
+KEY FINDINGS: Uniform visual field sensitivity with a physiological blind spot approximately 15° temporal to fixation. No arcuate defect or hemianopic pattern is evident.
+CONFIDENCE: high"
+vf_normal_02,Visual field (Humphrey),Normal,"Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB)",Normal,True,9.8,"DIAGNOSIS: Normal visual field
+KEY FINDINGS: Preserved visual field sensitivity with only the physiological blind spot and no significant defects on the deviation probability plots. Glaucoma Hemifield Test is within normal limits, with VFI 100%, MD +0.28 dB, and PSD 1.21 dB.
+CONFIDENCE: high"
+vf_hemianopia_01,Visual field (Humphrey),Hemianopia,"Left homonymous hemianopia (incongruous, OU)",Hemianopia,True,12.8,"DIAGNOSIS: Homonymous hemianopia
+KEY FINDINGS: Both eyes demonstrate left-sided visual field loss respecting the vertical meridian, with dense nasal field loss in OD and predominantly superior temporal field loss in OS. The right hemifields are relatively preserved.
+CONFIDENCE: high"
+vf_hemianopia_02,Visual field (Humphrey),Hemianopia,Left homonymous hemianopia (OU),Hemianopia,True,12.1,"DIAGNOSIS: Homonymous hemianopia
+KEY FINDINGS: Dense left hemifield loss in both eyes, sharply respecting the vertical meridian. The right hemifields are relatively preserved.
+CONFIDENCE: high"
+vf_hemianopia_03,Visual field (Humphrey),Hemianopia,Left homonymous hemianopia (OU),Hemianopia,True,10.5,"DIAGNOSIS: Homonymous hemianopia
+KEY FINDINGS: Dense left hemifield defects in both eyes respecting the vertical meridian, with relative preservation of the right hemifields.
+CONFIDENCE: high"
+vf_hemianopia_04,Visual field (Humphrey),Hemianopia,Right homonymous hemianopia (OU),Hemianopia,True,7.1,"DIAGNOSIS: Homonymous hemianopia
+KEY FINDINGS: Both eyes demonstrate dense right hemifield defects respecting the vertical meridian, with relative preservation of the left hemifields.
+CONFIDENCE: high"
+mcq1,text MCQ,Fungal keratitis,C,C,True,5.2,"C
+
+A dry, raised infiltrate with feathery margins and satellite lesions following vegetable-matter trauma is characteristic of fungal keratitis."
+mcq2,text MCQ,OCT DME,D,D,True,3.7,D. Cystoid intraretinal fluid and increased central macular thickness are characteristic OCT findings of diabetic macular edema due to retinal vascular leakage.
+mcq3,text MCQ,Glaucoma field,B,B,True,7.2,"B
+
+A superior arcuate scotoma respecting the horizontal midline with corresponding inferior optic-disc notching is characteristic of glaucomatous retinal nerve fiber loss."
+mcq4,text MCQ,Herpes keratitis,C,C,True,4.3,C. A dendritic corneal ulcer with terminal bulbs on fluorescein staining is characteristic of herpes simplex keratitis.
+mcq5,text MCQ,AMD,C,C,True,6.6,C. Soft drusen and retinal pigment epithelium irregularity without subretinal fluid are characteristic OCT findings of dry (non-neovascular) AMD.
+mcq06,text MCQ,Diabetic retinopathy,B,B,True,6.5,"B
+
+Microaneurysms are the earliest clinically visible lesions of diabetic retinopathy, resulting from retinal capillary pericyte loss and weakening of capillary walls."
+mcq07,text MCQ,Retinal artery occlusion,D,D,True,3.2,D. Sudden painless monocular vision loss with a relative afferent pupillary defect and a cherry-red spot is characteristic of central retinal artery occlusion.
+mcq08,text MCQ,Angle-closure glaucoma,A,A,True,3.7,"A. Acute angle-closure glaucoma requires immediate IOP reduction to prevent irreversible optic nerve damage, followed by laser peripheral iridotomy to relieve pupillary block."
+mcq09,text MCQ,Acanthamoeba keratitis,C,C,True,7.4,"C
+
+Severe pain out of proportion to clinical findings and a ring-shaped corneal infiltrate in a contact-lens wearer are classic features of Acanthamoeba keratitis."
+mcq10,text MCQ,Central serous chorioretinopathy,A,A,True,3.3,A. A dome-shaped serous neurosensory retinal detachment with subretinal fluid and a thickened choroid in a young man under stress is characteristic of central serous chorioretinopathy.
+mcq11,text MCQ,AMD,D,D,True,4.9,"D. Choroidal neovascularisation in wet AMD causes vascular leakage, resulting in subretinal fluid and/or pigment epithelial detachment on OCT."
+mcq12,text MCQ,Diabetic retinopathy,D,D,True,6.8,"D. Panretinal photocoagulation and/or anti-VEGF therapy promotes regression of retinal neovascularisation, reducing recurrent vitreous haemorrhage and the risk of severe vision loss."
+mcq13,text MCQ,Visual field / neuro-ophthalmology,A,A,True,4.4,"A. Compression of the optic chiasm damages crossing nasal retinal fibers, causing loss of the temporal visual fields in both eyes (bitemporal hemianopia)."
+mcq14,text MCQ,Cataract,C,C,True,8.7,"C. Gradual, painless visual loss with a white lens opacity in an older adult is characteristic of an age-related cataract."
+mcq15,text MCQ,Herpes keratitis,B,B,True,3.2,B. Topical acyclovir or trifluridine is first-line treatment for herpes simplex epithelial keratitis because it inhibits viral replication.
+mcq16,text MCQ,Corneal ulcer management,D,D,True,8.3,D. Topical corticosteroids can worsen active herpes simplex epithelial or fungal keratitis by suppressing local immune responses and delaying corneal healing.
+mcq17,text MCQ,Hypertensive retinopathy,A,A,True,4.8,"A. Flame-shaped haemorrhages, cotton-wool spots and optic disc swelling are characteristic of grade IV (malignant) hypertensive retinopathy."
+mcq18,text MCQ,Macular hole,C,C,True,4.4,C. A full-thickness defect involving all layers of the neurosensory retina at the fovea on OCT is diagnostic of a full-thickness macular hole.
+mcq19,text MCQ,Diabetic macular edema,B,B,True,5.4,"B. Intravitreal anti-VEGF injections reduce retinal vascular leakage and macular edema, improving visual acuity in centre-involving diabetic macular edema with visual impairment."
+mcq20,text MCQ,Retinal detachment,D,D,True,3.9,"D. A retinal tear with flashes, floaters, and a visual field shadow suggests retinal detachment, requiring urgent ophthalmic assessment and treatment to prevent permanent vision loss."
+mcq21,text MCQ,Glaucoma,A,A,True,4.3,A. An enlarged cup-to-disc ratio with inferior neuroretinal rim thinning and a corresponding superior arcuate scotoma is characteristic of primary open-angle glaucoma.
+mcq22,text MCQ,Bacterial keratitis,C,C,True,5.1,C. *Pseudomonas aeruginosa* is the most common cause of contact lens–associated bacterial keratitis because it readily adheres to lenses and forms biofilms.
+mcq23,text MCQ,Fungal keratitis,B,B,True,8.1,"B. Natamycin 5% is the first-line topical antifungal treatment for fungal keratitis, particularly infections caused by filamentous fungi such as *Fusarium* and *Aspergillus*."
+mcq24,text MCQ,Diabetic retinopathy,A,A,True,4.7,"A
+
+Neovascularisation of the disc is the hallmark of proliferative diabetic retinopathy, which can lead to vitreous haemorrhage and tractional retinal detachment."
+mcq25,text MCQ,Glaucoma field,B,B,True,4.4,B. Standard automated perimetry (Humphrey 24-2) detects subtle early glaucomatous visual field defects before central visual acuity is affected.
+mcq26,text MCQ,AMD,B,B,True,4.3,"B
+
+Intravitreal anti-VEGF is the first-line treatment for wet AMD because it suppresses abnormal choroidal neovascularisation and reduces vascular leakage, preserving or improving vision."
+mcq27,text MCQ,Epiretinal membrane,C,C,True,3.4,"C. An epiretinal membrane appears on OCT as a hyperreflective layer above the internal limiting membrane, causing traction and distortion of the foveal contour."
+mcq28,text MCQ,Fungal keratitis,A,A,True,3.5,"A. Fungal keratitis classically presents with a dry, raised corneal infiltrate with feathery margins and satellite lesions due to fungal hyphal invasion of the corneal stroma."
+mcq29,text MCQ,Retinal vein occlusion,D,D,True,5.1,D. Central retinal vein occlusion typically causes widespread retinal haemorrhages (“blood and thunder” fundus) and may lead to macular edema due to increased retinal venous pressure.
+mcq30,text MCQ,Angle-closure glaucoma,D,D,True,6.0,"D. Sudden painful red eye with an IOP of 50 mmHg strongly suggests acute angle-closure glaucoma, although a mid-dilated rather than small pupil is typical."
+vig01,clinical vignette,Fungal keratitis,Fungal keratitis; first-line topical natamycin 5%,(manual),True,3.9,"**Diagnosis:** Filamentous fungal keratitis (mycotic corneal ulcer), most likely caused by *Fusarium* or *Aspergillus*.
+
+**First-line management:** Urgent ophthalmology referral, corneal scraping for microscopy and culture, and immediate initiation of **topical natamycin 5% eye drops hourly**."
+vig02,clinical vignette,Bacterial keratitis,Pseudomonas aeruginosa bacterial keratitis; topical fluoroquinolone,(manual),True,6.0,"**Diagnosis:** *Pseudomonas aeruginosa* keratitis (contact lens–associated bacterial corneal ulcer).
+
+**First-line management:** Immediate ophthalmology referral, corneal scraping for culture, and intensive hourly topical antipseudomonal antibiotics (fortified tobramycin plus ceftazidime for this severe, sight-threatening presentation). Discontinue contact lens use immediately."
+vig03,clinical vignette,Herpes keratitis,Herpes simplex keratitis; topical antiviral; avoid topical corticosteroids,(manual),True,3.7,"**Diagnosis:** Herpes simplex virus (HSV) epithelial keratitis (dendritic ulcer).
+
+**Treatment:** Start topical ganciclovir or oral acyclovir and arrange urgent ophthalmology review. **Avoid topical corticosteroids** during active epithelial disease, as they can worsen viral replication and enlarge the ulcer."
+vig04,clinical vignette,AMD,Wet (neovascular) AMD; intravitreal anti-VEGF,(manual),True,3.4,"**Diagnosis:** Neovascular (wet) age-related macular degeneration (AMD).
+
+**First-line treatment:** Urgent ophthalmology referral for intravitreal anti-VEGF injections (e.g., aflibercept, ranibizumab, or bevacizumab)."
+vig05,clinical vignette,Diabetic macular edema,Diabetic macular edema; intravitreal anti-VEGF,(manual),True,3.1,"**Diagnosis:** Center-involving diabetic macular edema (DME).
+
+**First-line treatment:** Intravitreal anti-VEGF injections (e.g., aflibercept, ranibizumab, or bevacizumab), alongside optimization of glycemic and blood pressure control."
+vig06,clinical vignette,Angle-closure glaucoma,"Acute angle-closure glaucoma; urgent IOP lowering, then laser peripheral iridotomy",(manual),True,4.3,"**Diagnosis: Acute angle-closure glaucoma (ophthalmic emergency).**
+
+**Immediate management:** Administer IV acetazolamide 500 mg and topical timolol and brimonidine to rapidly lower intraocular pressure, followed by topical pilocarpine once IOP falls below 40 mmHg. Arrange emergency ophthalmology referral for definitive laser peripheral iridotomy."
+vig07,clinical vignette,Retinal detachment,Rhegmatogenous retinal detachment (impending); urgent referral for laser/surgery,(manual),True,4.5,"**Rhegmatogenous retinal detachment** secondary to a retinal tear, likely involving the inferior retina. This is an **ophthalmic emergency** requiring immediate same-day referral to a vitreoretinal specialist for urgent surgical repair to prevent permanent vision loss."
+vig08,clinical vignette,Diabetic retinopathy,Proliferative diabetic retinopathy; panretinal photocoagulation and/or anti-VEGF,(manual),True,7.7,"**Diagnosis:** High-risk proliferative diabetic retinopathy (PDR).
+
+**First-line treatment:** Urgent panretinal photocoagulation (PRP). If dense, non-clearing vitreous haemorrhage prevents laser treatment, pars plana vitrectomy with endolaser is indicated."
+vig09,clinical vignette,Retinal artery occlusion,"Central retinal artery occlusion; ocular emergency, urgent stroke work-up",(manual),True,3.4,"**Central retinal artery occlusion (CRAO)** — an acute retinal stroke and an ophthalmic emergency.
+
+Immediately transfer to a stroke-capable emergency department for urgent stroke evaluation and ophthalmology assessment. Urgently exclude giant cell arteritis given the patient's age, and start high-dose corticosteroids immediately if suspected."
+vig10,clinical vignette,Central serous chorioretinopathy,"Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",(manual),True,4.2,"**Diagnosis:** Central serous chorioretinopathy (CSCR).
+
+**First-line management:** Observation with OCT follow-up for 3–4 months, stress reduction, and avoidance of corticosteroids where medically feasible, as most acute cases resolve spontaneously."

@@ -1,7 +1,7 @@
 # Quiz "Đấu với AI" — MedGemma 2 nhãn khoa (web app tự host)
 
 ## Mục tiêu
-Web app để bác sĩ nhãn khoa làm bài thi chẩn đoán hình ảnh/lâm sàng và so sánh điểm của mình với 8 phương án AI đã chạy trong nghiên cứu MedGemma 2 (bản thảo v1), trên đúng cùng bộ câu hỏi.
+Web app để bác sĩ nhãn khoa làm bài thi chẩn đoán hình ảnh/lâm sàng và so sánh điểm của mình với 9 phương án AI đã chạy trong nghiên cứu MedGemma 2 (bản thảo v1), trên đúng cùng bộ câu hỏi.
 
 ## Quyết định đã chốt (user 11/12/2026)
 1. Hai chế độ: **Mini test 20 câu** (~10 phút) + **Full test 135 câu**.
@@ -20,10 +20,10 @@ Web app để bác sĩ nhãn khoa làm bài thi chẩn đoán hình ảnh/lâm s
 - Mini-20 đã chọn: `quiz-mini20-selection.json` (kèm số model đúng từng ca).
 
 ## Tính năng
-1. Trang chủ: giới thiệu ngắn (nghiên cứu gì, 135 ca, 8 model), 2 nút: Mini test (20 câu) / Full test (135 câu).
+1. Trang chủ: giới thiệu ngắn (nghiên cứu gì, 135 ca, 9 model), 2 nút: Mini test (20 câu) / Full test (135 câu).
 2. Làm bài: 1 câu/trang, mobile-first. Câu ảnh: hiện ảnh + 4 lựa chọn chẩn đoán. Câu text: hiện stem + 4 lựa chọn. Có nút Quay lại sửa câu trước, thanh tiến độ, đồng hồ bấm giờ (chỉ để tham khảo).
 3. Nộp bài → trang kết quả:
-   - Điểm của bạn (x/20 hoặc x/135) + %; so sánh trực quan với 8 model AI trên đúng cùng bộ câu (biểu đồ cột giống ảnh Facebook đã làm: 2 cột ảnh/text + tổng ở đỉnh).
+   - Điểm của bạn (x/20 hoặc x/135) + %; so sánh trực quan với 9 model AI trên đúng cùng bộ câu (biểu đồ cột giống ảnh Facebook đã làm: 2 cột ảnh/text + tổng ở đỉnh).
    - Từng câu: đáp án bạn chọn vs đáp án đúng + model nào đúng/sai câu đó.
    - Điểm OCT riêng (nhóm khó nhất) nếu có.
 4. Thống kê chung (từ Firestore): số người đã làm, điểm trung bình bác sĩ vs AI, leaderboard top 10 (chỉ tên tự nguyện), phân bố điểm.

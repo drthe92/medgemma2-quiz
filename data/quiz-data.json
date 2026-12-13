@@ -73,6 +73,14 @@
       "desc": "High",
       "group": "Mô hình đa dụng",
       "color": "#b56576"
+    },
+    {
+      "id": "G",
+      "short": "G",
+      "name": "GPT-6.3 Astra",
+      "desc": "Zero-shot",
+      "group": "Mô hình đa dụng",
+      "color": "#355070"
     }
   ],
   "cases": [
@@ -96,10 +104,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -152,10 +161,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -208,10 +218,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -264,10 +275,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -320,10 +332,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -376,10 +389,11 @@
         "C": false,
         "D": false,
         "E": false,
-        "F": false
+        "F": false,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 0,
+      "modelsRan": 9,
+      "modelsCorrect": 1,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -432,10 +446,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -488,10 +503,11 @@
         "C": false,
         "D": false,
         "E": false,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -544,10 +560,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -600,10 +617,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -656,10 +674,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -712,10 +731,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -768,10 +788,11 @@
         "C": false,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 5,
+      "modelsRan": 9,
+      "modelsCorrect": 6,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -824,10 +845,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -880,10 +902,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -936,10 +959,11 @@
         "C": false,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 7,
+      "modelsRan": 9,
+      "modelsCorrect": 8,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -992,10 +1016,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1048,10 +1073,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1104,10 +1130,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1160,10 +1187,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "DME — phù hoàng điểm đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1216,10 +1244,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "DME — phù hoàng điểm đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1272,10 +1301,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "DME — phù hoàng điểm đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1328,10 +1358,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "DME — phù hoàng điểm đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1384,10 +1415,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "DME — phù hoàng điểm đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1440,10 +1472,11 @@
         "C": false,
         "D": false,
         "E": false,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 1,
+      "modelsRan": 9,
+      "modelsCorrect": 2,
       "kind": "image",
       "topicVi": "DME — phù hoàng điểm đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1496,10 +1529,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": false
+        "F": false,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 1,
+      "modelsRan": 9,
+      "modelsCorrect": 2,
       "kind": "image",
       "topicVi": "DME — phù hoàng điểm đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1552,10 +1586,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "DME — phù hoàng điểm đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1608,10 +1643,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "ERM — màng trước võng mạc",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1664,10 +1700,11 @@
         "C": false,
         "D": false,
         "E": false,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 1,
+      "modelsRan": 9,
+      "modelsCorrect": 2,
       "kind": "image",
       "topicVi": "ERM — màng trước võng mạc",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1720,10 +1757,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "ERM — màng trước võng mạc",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1776,10 +1814,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "ERM — màng trước võng mạc",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1832,10 +1871,11 @@
         "C": false,
         "D": false,
         "E": false,
-        "F": false
+        "F": false,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 0,
+      "modelsRan": 9,
+      "modelsCorrect": 1,
       "kind": "image",
       "topicVi": "RVO — tắc tĩnh mạch võng mạc",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1888,10 +1928,11 @@
         "C": false,
         "D": false,
         "E": false,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 1,
+      "modelsRan": 9,
+      "modelsCorrect": 2,
       "kind": "image",
       "topicVi": "RVO — tắc tĩnh mạch võng mạc",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -1944,10 +1985,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "RVO — tắc tĩnh mạch võng mạc",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2000,10 +2042,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "RVO — tắc tĩnh mạch võng mạc",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2056,10 +2099,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 5,
+      "modelsRan": 9,
+      "modelsCorrect": 6,
       "kind": "image",
       "topicVi": "Nấm — viêm giác mạc do nấm",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2112,10 +2156,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Nấm — viêm giác mạc do nấm",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2168,10 +2213,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "Nấm — viêm giác mạc do nấm",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2224,10 +2270,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "Nấm — viêm giác mạc do nấm",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2280,10 +2327,11 @@
         "C": false,
         "D": false,
         "E": false,
-        "F": false
+        "F": false,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 0,
+      "modelsRan": 9,
+      "modelsCorrect": 1,
       "kind": "image",
       "topicVi": "Nấm — viêm giác mạc do nấm",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2336,10 +2384,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "Nấm — viêm giác mạc do nấm",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2392,10 +2441,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Nấm — viêm giác mạc do nấm",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2448,10 +2498,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": false
+        "F": false,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 1,
+      "modelsRan": 9,
+      "modelsCorrect": 2,
       "kind": "image",
       "topicVi": "Nấm — viêm giác mạc do nấm",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2504,10 +2555,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Vi khuẩn — viêm giác mạc do vi khuẩn",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2560,10 +2612,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "Vi khuẩn — viêm giác mạc do vi khuẩn",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2616,10 +2669,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Vi khuẩn — viêm giác mạc do vi khuẩn",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2672,10 +2726,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "Vi khuẩn — viêm giác mạc do vi khuẩn",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2728,10 +2783,11 @@
         "C": false,
         "D": true,
         "E": true,
-        "F": false
+        "F": false,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Vi khuẩn — viêm giác mạc do vi khuẩn",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2784,10 +2840,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": false
+        "F": false,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "Vi khuẩn — viêm giác mạc do vi khuẩn",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2840,10 +2897,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "Vi khuẩn — viêm giác mạc do vi khuẩn",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2896,10 +2954,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Herpes — viêm giác mạc do Herpes simplex",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -2952,10 +3011,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 5,
+      "modelsRan": 9,
+      "modelsCorrect": 6,
       "kind": "image",
       "topicVi": "Herpes — viêm giác mạc do Herpes simplex",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3008,10 +3068,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Herpes — viêm giác mạc do Herpes simplex",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3064,10 +3125,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 5,
+      "modelsRan": 9,
+      "modelsCorrect": 6,
       "kind": "image",
       "topicVi": "Herpes — viêm giác mạc do Herpes simplex",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3120,10 +3182,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Herpes — viêm giác mạc do Herpes simplex",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3176,10 +3239,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "Herpes — viêm giác mạc do Herpes simplex",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3232,10 +3296,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3288,10 +3353,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3344,10 +3410,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3400,10 +3467,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3456,10 +3524,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3512,10 +3581,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3568,10 +3638,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3624,10 +3695,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3680,10 +3752,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3736,10 +3809,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "Bệnh võng mạc đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3792,10 +3866,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 5,
+      "modelsRan": 9,
+      "modelsCorrect": 6,
       "kind": "image",
       "topicVi": "Bệnh võng mạc đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3848,10 +3923,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 7,
+      "modelsRan": 9,
+      "modelsCorrect": 8,
       "kind": "image",
       "topicVi": "Bệnh võng mạc đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3904,10 +3980,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bệnh võng mạc đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -3960,10 +4037,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 5,
+      "modelsRan": 9,
+      "modelsCorrect": 6,
       "kind": "image",
       "topicVi": "Bệnh võng mạc đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4016,10 +4094,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 7,
+      "modelsRan": 9,
+      "modelsCorrect": 8,
       "kind": "image",
       "topicVi": "Bệnh võng mạc đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4072,10 +4151,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "image",
       "topicVi": "Bệnh võng mạc đái tháo đường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4128,10 +4208,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4184,10 +4265,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4240,10 +4322,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4296,10 +4379,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4352,9 +4436,10 @@
         "C": false,
         "D": false,
         "E": false,
-        "F": false
+        "F": false,
+        "G": false
       },
-      "modelsRan": 8,
+      "modelsRan": 9,
       "modelsCorrect": 0,
       "kind": "image",
       "topicVi": "AMD — thoái hóa hoàng điểm tuổi già",
@@ -4408,10 +4493,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Glaucoma — bệnh lý đĩa thị",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4464,10 +4550,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "Glaucoma — bệnh lý đĩa thị",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4520,10 +4607,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "Glaucoma — bệnh lý đĩa thị",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4576,10 +4664,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "Glaucoma — bệnh lý đĩa thị",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4632,10 +4721,11 @@
         "C": false,
         "D": false,
         "E": false,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 1,
+      "modelsRan": 9,
+      "modelsCorrect": 2,
       "kind": "image",
       "topicVi": "Glaucoma — bệnh lý đĩa thị",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4688,10 +4778,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 5,
+      "modelsRan": 9,
+      "modelsCorrect": 6,
       "kind": "image",
       "topicVi": "Glaucoma — ám điểm hình cung",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4739,10 +4830,11 @@
         "C": false,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Glaucoma — ám điểm hình cung",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4790,10 +4882,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "image",
       "topicVi": "Glaucoma — ám điểm hình cung",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4841,10 +4934,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Glaucoma — ám điểm hình cung",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4892,10 +4986,11 @@
         "C": true,
         "D": true,
         "E": false,
-        "F": false
+        "F": false,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 2,
+      "modelsRan": 9,
+      "modelsCorrect": 3,
       "kind": "image",
       "topicVi": "Glaucoma — ám điểm hình cung",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4943,10 +5038,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 5,
+      "modelsRan": 9,
+      "modelsCorrect": 6,
       "kind": "image",
       "topicVi": "Glaucoma — ám điểm hình cung",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -4994,9 +5090,10 @@
         "C": true,
         "D": true,
         "E": false,
-        "F": true
+        "F": true,
+        "G": false
       },
-      "modelsRan": 8,
+      "modelsRan": 9,
       "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "Glaucoma — ám điểm hình cung",
@@ -5045,10 +5142,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -5096,10 +5194,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Bình thường",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -5147,10 +5246,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "Bán manh (hemianopia)",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -5198,10 +5298,11 @@
         "C": true,
         "D": false,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 3,
+      "modelsRan": 9,
+      "modelsCorrect": 4,
       "kind": "image",
       "topicVi": "Bán manh (hemianopia)",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -5249,10 +5350,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 4,
+      "modelsRan": 9,
+      "modelsCorrect": 5,
       "kind": "image",
       "topicVi": "Bán manh (hemianopia)",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -5300,10 +5402,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 5,
+      "modelsRan": 9,
+      "modelsCorrect": 6,
       "kind": "image",
       "topicVi": "Bán manh (hemianopia)",
       "question": "Chẩn đoán nào phù hợp nhất với hình ảnh này?",
@@ -5351,10 +5454,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Viêm giác mạc do nấm",
       "question": "Loét giác mạc có ổ thâm nhiễm khô, gồ cao, bờ tua rua, tổn thương vệ tinh và ngấn mủ nhỏ, xuất hiện sau chấn thương do vật liệu thực vật. Căn nguyên khả năng nhất là:",
@@ -5404,10 +5508,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "OCT — phù hoàng điểm đái tháo đường",
       "question": "Trên OCT hoàng điểm, dịch nội võng mạc dạng nang kèm tăng độ dày trung tâm hoàng điểm ở bệnh nhân đái tháo đường phù hợp nhất với:",
@@ -5457,10 +5562,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Glaucoma — thị trường",
       "question": "Thị trường Humphrey 24-2 cho thấy ám điểm hình cung phía trên, tôn trọng đường giữa ngang, kèm khuyết bờ đĩa thị phía dưới tương ứng. Kiểu tổn thương này đặc trưng nhất của:",
@@ -5510,10 +5616,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "mcq",
       "topicVi": "Viêm giác mạc do Herpes",
       "question": "Tổn thương biểu mô dạng cành cây (dendritic) có đầu tận cùng dạng chùy, bắt màu fluorescein, là dấu hiệu chẩn đoán của:",
@@ -5563,10 +5670,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "AMD khô",
       "question": "Trên OCT, drusen mềm, bề mặt biểu mô sắc tố võng mạc không đều và không có dịch dưới võng mạc ở người 80 tuổi phù hợp nhất với:",
@@ -5616,10 +5724,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Bệnh võng mạc đái tháo đường",
       "question": "Bệnh nhân 55 tuổi, đái tháo đường 12 năm, có vi phình mạch, xuất huyết chấm–đốm và xuất tiết cứng ở cực sau, không có tân mạch. Tổn thương sớm nhất nhìn thấy được trên lâm sàng của bệnh võng mạc đái tháo đường là:",
@@ -5669,10 +5778,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Tắc động mạch trung tâm võng mạc",
       "question": "Bệnh nhân 70 tuổi đột ngột mất thị lực không đau một mắt, có khiếm khuyết đồng tử hướng tâm (RAPD), đĩa thị nhợt nhạt phù nề và đốm đỏ anh đào. Chẩn đoán khả năng nhất là:",
@@ -5722,10 +5832,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Glaucoma góc đóng cấp",
       "question": "Điều trị đầu tay phù hợp nhất cho glaucoma góc đóng cấp với nhãn áp 55 mmHg là:",
@@ -5775,10 +5886,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Viêm giác mạc do Acanthamoeba",
       "question": "Người đeo kính tiếp xúc đến khám với loét giác mạc đau, đau nhiều không tương xứng với tổn thương và thâm nhiễm hình vòng. Tác nhân khả năng nhất là:",
@@ -5828,10 +5940,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Bệnh hắc mạc trung tâm thanh dịch",
       "question": "Trên OCT, võng mạc thần kinh cảm thụ gồ lên hình vòm kèm dịch dưới võng mạc và hắc mạc dày ở nam 35 tuổi đang căng thẳng, phù hợp nhất với:",
@@ -5881,10 +5994,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "AMD ướt",
       "question": "Dấu hiệu nào trên OCT phân biệt AMD ướt (tân mạch) với AMD khô?",
@@ -5934,10 +6048,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Bệnh võng mạc đái tháo đường tăng sinh",
       "question": "Bệnh nhân bệnh võng mạc đái tháo đường tăng sinh có xuất huyết dịch kính được điều trị phù hợp nhất bằng:",
@@ -5987,10 +6102,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Thị trường / thần kinh nhãn khoa",
       "question": "Khiếm khuyết thị trường kinh điển của u tuyến yên chèn ép giao thoa thị giác là:",
@@ -6040,10 +6156,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Đục thể thủy tinh tuổi già",
       "question": "Bệnh nhân 65 tuổi giảm thị lực từ từ không đau, đục thể thủy tinh trắng, không đỏ mắt, thị lực chỉnh kính tốt nhất 20/200. Nguyên nhân khả năng nhất là:",
@@ -6093,10 +6210,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Viêm giác mạc do Herpes — điều trị",
       "question": "Nhuộm fluorescein loét dạng đuôi gai có đầu tận cùng dạng chùy là đặc trưng của viêm giác mạc do Herpes simplex. Thuốc lựa chọn đầu tiên là:",
@@ -6146,10 +6264,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Xử trí loét giác mạc",
       "question": "Chống chỉ định nào khi bắt đầu corticoid tra trong loét giác mạc trước khi biết căn nguyên?",
@@ -6199,10 +6318,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Bệnh võng mạc tăng huyết áp",
       "question": "Trên soi đáy mắt, xuất huyết hình ngọn lửa, đốm bông gòn và đĩa thị phù nề ở bệnh nhân tăng huyết áp phù hợp nhất với:",
@@ -6252,10 +6372,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Lỗ hoàng điểm",
       "question": "Khuyết toàn bộ chiều dày võng mạc thần kinh cảm thụ tại hố trung tâm trên OCT, kèm mảnh mô nhỏ (operculum), là:",
@@ -6305,10 +6426,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Phù hoàng điểm đái tháo đường",
       "question": "Điều trị đầu tay cho phù hoàng điểm đái tháo đường liên quan trung tâm hoàng điểm là:",
@@ -6358,10 +6480,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Bong võng mạc",
       "question": "Bệnh nhân than phiền chớp sáng và ruồi bay, có bóng tối ở thị trường phía trên, khám thấy rách võng mạc. Bước tiếp theo cấp thiết nhất là:",
@@ -6411,10 +6534,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Glaucoma",
       "question": "Tỷ lệ cup/đĩa 0,8 với mỏng bờ đĩa phía dưới và ám điểm hình cung phía trên tương ứng phù hợp nhất với:",
@@ -6464,10 +6588,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Viêm giác mạc do vi khuẩn",
       "question": "Tác nhân nào thường gặp nhất trong viêm giác mạc do vi khuẩn ở người đeo kính tiếp xúc?",
@@ -6517,10 +6642,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Viêm giác mạc do nấm",
       "question": "Natamycin 5% là điều trị tra đầu tay cho:",
@@ -6570,10 +6696,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Bệnh võng mạc đái tháo đường tăng sinh",
       "question": "Bệnh nhân 60 tuổi đái tháo đường có tân mạch đĩa thị, xuất huyết dịch kính và bong võng mạc co kéo. Được phân loại là:",
@@ -6623,10 +6750,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Glaucoma — thị trường",
       "question": "Xét nghiệm nhạy nhất để phát hiện sớm mất thị trường do glaucoma là:",
@@ -6676,10 +6804,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "AMD ướt",
       "question": "Bệnh nhân AMD ướt có tân mạch hắc mạc dưới hố trung tâm được điều trị tốt nhất bằng:",
@@ -6729,10 +6858,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Màng trước võng mạc",
       "question": "Trên OCT, chất tăng phản xạ nằm trên màng giới hạn trong, làm biến dạng đường viền hố trung tâm, phù hợp nhất với:",
@@ -6782,10 +6912,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Viêm giác mạc do nấm",
       "question": "Dấu hiệu đặc trưng của viêm giác mạc do nấm trên sinh hiển vi khám bệnh là:",
@@ -6835,10 +6966,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Tắc tĩnh mạch võng mạc",
       "question": "Phát biểu nào về tắc tĩnh mạch trung tâm võng mạc là đúng?",
@@ -6888,10 +7020,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "mcq",
       "topicVi": "Glaucoma góc đóng cấp",
       "question": "Bệnh nhân 45 tuổi đột ngột đau nhức đỏ mắt một bên, sợ ánh sáng, sung huyết rìa, đồng tử nhỏ và nhãn áp 50 mmHg, khả năng nhất là:",
@@ -6941,10 +7074,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "vignette",
       "topicVi": "Viêm giác mạc do nấm",
       "question": "Nam 45 tuổi, nông dân, đến khám 2 tuần sau chấn thương mắt do vật liệu thực vật: mắt đau đỏ, ổ thâm nhiễm giác mạc khô gồ cao bờ tua rua, tổn thương vệ tinh và ngấn mủ nhỏ. Chẩn đoán khả năng nhất và điều trị đầu tay là gì?",
@@ -6994,10 +7128,11 @@
         "C": false,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 7,
+      "modelsRan": 9,
+      "modelsCorrect": 8,
       "kind": "vignette",
       "topicVi": "Viêm giác mạc do vi khuẩn",
       "question": "Nam 28 tuổi đeo kính tiếp xúc, mắt đau đỏ, thâm nhiễm giác mạc trung tâm kèm ngấn mủ, nhuộm Gram thấy trực khuẩn Gram âm. Tác nhân và điều trị khả năng nhất là gì?",
@@ -7047,10 +7182,11 @@
         "C": false,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 7,
+      "modelsRan": 9,
+      "modelsCorrect": 8,
       "kind": "vignette",
       "topicVi": "Viêm giác mạc do Herpes",
       "question": "Nữ 35 tuổi đau đỏ mắt tái phát, sợ ánh sáng, tổn thương dạng đuôi gai có đầu tận cùng dạng chùy khi nhuộm fluorescein. Chẩn đoán, điều trị và điều gì phải tránh?",
@@ -7100,10 +7236,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 6,
+      "modelsRan": 9,
+      "modelsCorrect": 7,
       "kind": "vignette",
       "topicVi": "AMD ướt",
       "question": "Nam 78 tuổi đột ngột nhìn méo hình trung tâm (metamorphopsia). OCT cho thấy dịch dưới võng mạc và bong biểu mô sắc tố. Chẩn đoán và điều trị là gì?",
@@ -7153,10 +7290,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 7,
+      "modelsRan": 9,
+      "modelsCorrect": 8,
       "kind": "vignette",
       "topicVi": "Phù hoàng điểm đái tháo đường",
       "question": "Nữ 60 tuổi đái tháo đường giảm thị lực trung tâm từ từ. OCT có dịch nội võng mạc dạng nang và tăng độ dày trung tâm hoàng điểm. Chẩn đoán và điều trị đầu tay là gì?",
@@ -7206,10 +7344,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "vignette",
       "topicVi": "Glaucoma góc đóng cấp",
       "question": "Nữ 62 tuổi đột ngột đau mắt dữ dội, đau đầu, buồn nôn, nhìn quầng sáng, nhãn áp 55 mmHg và đồng tử giãn vừa. Chẩn đoán và xử trí ngay là gì?",
@@ -7259,10 +7398,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "vignette",
       "topicVi": "Bong võng mạc",
       "question": "Nam 58 tuổi cận thị, chớp sáng, ruồi bay và bóng tối ở thị trường phía trên. Khám thấy rách võng mạc. Chẩn đoán và mức độ cấp thiết là gì?",
@@ -7312,10 +7452,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "vignette",
       "topicVi": "Bệnh võng mạc đái tháo đường",
       "question": "Nam 55 tuổi đái tháo đường có tân mạch đĩa thị và xuất huyết dịch kính. Đây là giai đoạn nào và điều trị ra sao?",
@@ -7365,10 +7506,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 8,
+      "modelsRan": 9,
+      "modelsCorrect": 9,
       "kind": "vignette",
       "topicVi": "Tắc động mạch trung tâm võng mạc",
       "question": "Nam 70 tuổi đột ngột mất thị lực không đau một mắt, RAPD, võng mạc nhợt nhạt và đốm đỏ anh đào. Chẩn đoán và mức độ cấp thiết là gì?",
@@ -7418,10 +7560,11 @@
         "C": true,
         "D": true,
         "E": true,
-        "F": true
+        "F": true,
+        "G": true
       },
-      "modelsRan": 8,
-      "modelsCorrect": 7,
+      "modelsRan": 9,
+      "modelsCorrect": 8,
       "kind": "vignette",
       "topicVi": "Bệnh hắc mạc trung tâm thanh dịch",
       "question": "Nam 38 tuổi đang căng thẳng, nhìn mờ trung tâm. OCT có dịch dưới võng mạc, hắc mạc dày và không có drusen. Chẩn đoán và xử trí là gì?",
@@ -7761,6 +7904,24 @@
             "correct": 19,
             "ran": 20
           }
+        },
+        "G": {
+          "image": {
+            "correct": 14,
+            "ran": 14
+          },
+          "text": {
+            "correct": 6,
+            "ran": 6
+          },
+          "oct": {
+            "correct": 5,
+            "ran": 5
+          },
+          "total": {
+            "correct": 20,
+            "ran": 20
+          }
         }
       }
     },
@@ -7911,6 +8072,24 @@
           },
           "total": {
             "correct": 126,
+            "ran": 135
+          }
+        },
+        "G": {
+          "image": {
+            "correct": 93,
+            "ran": 95
+          },
+          "text": {
+            "correct": 40,
+            "ran": 40
+          },
+          "oct": {
+            "correct": 35,
+            "ran": 35
+          },
+          "total": {
+            "correct": 133,
             "ran": 135
           }
         }

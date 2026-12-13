@@ -47,6 +47,7 @@ expected_full = {
     "D": (41, 40, 81),
     "E": (84, 40, 124),
     "F": (86, 40, 126),
+    "G": (93, 40, 133),
 }
 for model, (image, text, total) in expected_full.items():
     s = full[model]
@@ -62,6 +63,7 @@ expected_mini = {
     "D": (3, 6, 9),
     "E": (14, 6, 20),
     "F": (13, 6, 19),
+    "G": (14, 6, 20),
 }
 for model, (image, text, total) in expected_mini.items():
     s = mini[model]

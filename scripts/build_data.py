@@ -6,7 +6,7 @@ Inputs (in ./data):
   images_manifest.csv           case_id -> filename for the 95 images
   quiz-mini20-selection.json    the 20-case mini test chosen by Muse
   phase2_text_cases.json        30 MCQs + 10 vignettes (Vietnamese + English)
-  *_scored.csv                  per-case results for the 8 AI arms
+  *_scored.csv                  per-case results for the 9 AI arms
 
 Outputs:
   assets/js/data.js             window.QUIZ_DATA = {...}
@@ -96,6 +96,14 @@ MODELS = [
         "group": "Mô hình đa dụng",
         "color": "#b56576",
     },
+    {
+        "id": "G",
+        "short": "G",
+        "name": "GPT-6.3 Astra",
+        "desc": "Zero-shot",
+        "group": "Mô hình đa dụng",
+        "color": "#355070",
+    },
 ]
 
 SCORE_FILES = {
@@ -107,6 +115,7 @@ SCORE_FILES = {
     "D": "medgemma2_medrag_armd_results_scored.csv",
     "E": "medgemma2_medrag_arme_results_scored.csv",
     "F": "medgemma2_medrag_armf_full135_results_scored.csv",
+    "G": "astra_arm_g_results_scored.csv",
 }
 
 MODALITY_VI = {

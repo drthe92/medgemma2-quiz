@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Đấu với AI — Quiz nhãn khoa MedGemma 2</title>
-  <meta name="description" content="Làm 20 hoặc 135 câu chẩn đoán nhãn khoa, rồi so sánh điểm của bạn với 8 mô hình AI trên đúng cùng bộ câu hỏi.">
+  <meta name="description" content="Làm 20 hoặc 135 câu chẩn đoán nhãn khoa, rồi so sánh điểm của bạn với 9 mô hình AI trên đúng cùng bộ câu hỏi.">
   <meta name="theme-color" content="#0e4d53">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e5b62'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f4efe4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23d95f43'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/app.css">
@@ -33,7 +33,7 @@
         <div>
           <p class="eyebrow">MedGemma 2 · Nghiên cứu nhãn khoa</p>
           <h1>Bạn đọc ảnh<br><span>giỏi hơn AI?</span></h1>
-          <p class="lede">20 hoặc 135 ca nhãn khoa thật. Chọn đáp án, rồi xem bạn đứng ở đâu so với 8 mô hình AI trên đúng bộ câu hỏi của nghiên cứu.</p>
+          <p class="lede">20 hoặc 135 ca nhãn khoa thật. Chọn đáp án, rồi xem bạn đứng ở đâu so với 9 mô hình AI trên đúng bộ câu hỏi của nghiên cứu.</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="quiz.html?mode=mini">Mini test · 20 câu <span class="arrow" aria-hidden="true">→</span></a>
             <a class="btn btn-quiet btn-lg" href="quiz.html?mode=full">Full test · 135 câu</a>
@@ -45,7 +45,7 @@
           <div class="scorecard-head">
             <div>
               <h2>Bảng điểm nghiên cứu</h2>
-              <p>Full test · 135 ca · 8 mô hình</p>
+              <p>Full test · 135 ca · 9 mô hình</p>
             </div>
             <span class="scorecard-badge">Bản thảo v1</span>
           </div>
@@ -86,7 +86,7 @@
               </div>
               <span class="tag gold">Khuyên dùng lần đầu</span>
             </div>
-            <p>Bộ 20 câu do Muse chọn: cân bằng nhóm bệnh và ưu tiên các ca mà 8 mô hình AI bất đồng nhiều nhất. Đủ nhanh để làm trong giờ nghỉ, đủ khó để phân biệt.</p>
+            <p>Bộ 20 câu do Muse chọn: cân bằng nhóm bệnh và ưu tiên các ca mà các mô hình AI bất đồng nhiều nhất. Đủ nhanh để làm trong giờ nghỉ, đủ khó để phân biệt.</p>
             <div class="chips">
               <span class="tag teal">14 ca ảnh</span>
               <span class="tag">6 ca text</span>
@@ -108,7 +108,7 @@
               </div>
               <span class="tag">Toàn bộ nghiên cứu</span>
             </div>
-            <p>Toàn bộ bộ test đóng băng: 95 ca ảnh (OCT, giác mạc, đáy mắt, thị trường) và 40 ca text. So sánh trực tiếp với điểm của cả 8 nhánh AI.</p>
+            <p>Toàn bộ bộ test đóng băng: 95 ca ảnh (OCT, giác mạc, đáy mắt, thị trường) và 40 ca text. So sánh trực tiếp với điểm của cả 9 nhánh AI.</p>
             <div class="chips">
               <span class="tag teal">95 ca ảnh</span>
               <span class="tag">40 ca text</span>
@@ -149,20 +149,20 @@
         <div class="section-head">
           <div>
             <p class="kicker">Nghiên cứu nền</p>
-            <h2>8 mô hình, một bộ câu hỏi</h2>
+            <h2>9 mô hình, một bộ câu hỏi</h2>
           </div>
           <p>Cùng 135 ca, cùng đáp án, cùng cách chấm. Điểm dưới đây là kết quả đã công bố trong bản thảo v1.</p>
         </div>
         <div class="panel">
           <div class="table-scroll">
-            <table aria-label="Điểm của 8 mô hình AI trên full test">
+            <table aria-label="Điểm của 9 mô hình AI trên full test">
               <thead>
                 <tr><th>Nhánh</th><th>Mô hình</th><th class="num">Ảnh /95</th><th class="num">Text /40</th><th class="num">Tổng /135</th></tr>
               </thead>
               <tbody id="home-model-table"></tbody>
             </table>
           </div>
-          <p class="chart-note">Nhánh F (Gemini 4 Neon) đã chạy đủ 135 ca: ảnh 86/95, text 40/40, tổng 126/135 — cao nhất danh nghĩa trong 8 nhánh.</p>
+          <p class="chart-note">Nhánh G (GPT-6.3 Astra) dẫn đầu với 133/135 (ảnh 93/95, text 40/40); nhánh F (Gemini 4 Neon) đạt 126/135.</p>
         </div>
       </div>
     </section>

@@ -1,10 +1,10 @@
 # Đấu với AI — Quiz nhãn khoa MedGemma 2
 
-Static web app để bác sĩ nhãn khoa làm bài chẩn đoán hình ảnh/lâm sàng và so sánh điểm với **8 nhánh AI** trên đúng cùng bộ câu hỏi của nghiên cứu MedGemma 2 (bản thảo v1, 11/12/2026).
+Static web app để bác sĩ nhãn khoa làm bài chẩn đoán hình ảnh/lâm sàng và so sánh điểm với **9 nhánh AI** trên đúng cùng bộ câu hỏi của nghiên cứu MedGemma 2 (bản thảo v1, 11/12/2026).
 
 - **Mini test 20 câu** (~10 phút): 14 ca ảnh + 6 ca text, chọn có chủ đích để cân bằng nhóm bệnh và ưu tiên ca AI bất đồng.
 - **Full test 135 câu** (~45–60 phút): 95 ca ảnh (OCT 35, giác mạc 22, đáy mắt 25, thị trường 13) + 40 ca text (30 MCQ, 10 vignette).
-- Kết quả: điểm tổng/ảnh/text/OCT, biểu đồ so sánh với 8 mô hình, đối chiếu từng câu (bạn chọn gì, đáp án, mô hình nào đúng/sai, nguồn + giấy phép ảnh).
+- Kết quả: điểm tổng/ảnh/text/OCT, biểu đồ so sánh với 9 mô hình, đối chiếu từng câu (bạn chọn gì, đáp án, mô hình nào đúng/sai, nguồn + giấy phép ảnh).
 - Thống kê cộng đồng: số người làm, điểm trung bình, phân bố điểm, top 10 (chỉ tên tự nguyện).
 - Không cần đăng nhập; không thu thập email/SĐT/cookie quảng cáo.
 
@@ -39,7 +39,7 @@ python3 -m http.server 8000
 | `data/quiz-mini20-selection.json` | 20 ca mini do Muse chọn |
 | `data/image-map.csv` | Tên file web trung tính ↔ ca gốc, nguồn, giấy phép |
 | `data/phase2_text_cases.json` | 30 MCQ + 10 vignette, bản Việt + Anh |
-| `data/*_scored.csv` | Kết quả từng ca của 8 nhánh AI |
+| `data/*_scored.csv` | Kết quả từng ca của 9 nhánh AI |
 
 Ảnh gốc nằm ở `data/images/images/` (95 file, ~40 MB). Build script copy sang `assets/images/`.
 
@@ -163,7 +163,7 @@ Chạy lại script này định kỳ (cron, Cloud Scheduler, thủ công) sau m
 - **MCQ:** đúng khi chọn đúng chữ cái đáp án gốc; thứ tự lựa chọn giữ nguyên bản nghiên cứu.
 - **Vignette:** bản gốc là câu hỏi mở, được chuyển thành 4 lựa chọn kết hợp chẩn đoán + xử trí. Điểm AI vẫn lấy từ chấm đáp án mở gốc.
 - **Điểm AI:** đọc từ `*_scored.csv`, không chấm lại theo 4 lựa chọn. Vì vậy đây là so sánh trên cùng ca bệnh, không phải cùng định dạng câu hỏi.
-- **Nhánh F (Gemini 4 Neon):** chạy đủ 135 ca — ảnh 86/95, text 40/40 (chạy bổ sung 40 ca text ngày 11/12/2026), tổng **126/135 (93,3%)**, cao nhất danh nghĩa.
+- **Nhánh F (Gemini 4 Neon):** chạy đủ 135 ca — ảnh 86/95, text 40/40 (chạy bổ sung 40 ca text ngày 11/12/2026), tổng **126/135 (93,3%)**.
 
 Điểm tham chiếu full test:
 
@@ -176,9 +176,10 @@ Chạy lại script này định kỳ (cron, Cloud Scheduler, thủ công) sau m
 | C | DeepSeek + MED-RAG | 48 | 38 | 86 |
 | D | DeepSeek | 41 | 40 | 81 |
 | E | Gemini 4 Hydrogen High | 84 | 40 | 124 |
-| F | Gemini 4 Neon High | 86 | 40 | 126/135 |
+| F | Gemini 4 Neon High | 86 | 40 | 126 |
+| G | GPT-6.3 Astra | 93 | 40 | 133 |
 
-Mini test tái tính trên đúng 20 ca: A 8/20, 26B 12/20, B 9/20, B0 8/20, C 11/20, D 9/20, E 20/20, F 13/14 ca ảnh.
+Mini test tái tính trên đúng 20 ca: A 8/20, 26B 12/20, B 9/20, B0 8/20, C 11/20, D 9/20, E 20/20, F 19/20, G 20/20.
 
 ---
 

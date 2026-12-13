@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Phương pháp &amp; dữ liệu — Đấu với AI</title>
-  <meta name="description" content="Cách xây bộ test, cách chấm điểm, 8 nhánh AI, giấy phép ảnh và giới hạn của nghiên cứu MedGemma 2 nhãn khoa.">
+  <meta name="description" content="Cách xây bộ test, cách chấm điểm, 9 nhánh AI, giấy phép ảnh và giới hạn của nghiên cứu MedGemma 2 nhãn khoa.">
   <meta name="theme-color" content="#0e4d53">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e5b62'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f4efe4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23d95f43'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/app.css">
@@ -32,7 +32,7 @@
       <div class="wrap">
         <p class="kicker">Minh bạch phương pháp</p>
         <h1>Bộ test này được xây thế nào?</h1>
-        <p>Tóm tắt đủ để bạn đọc kết quả một cách có phê phán: dữ liệu, cách chấm, 8 nhánh AI, giấy phép ảnh và những giới hạn đã biết.</p>
+        <p>Tóm tắt đủ để bạn đọc kết quả một cách có phê phán: dữ liệu, cách chấm, 9 nhánh AI, giấy phép ảnh và những giới hạn đã biết.</p>
       </div>
     </section>
 
@@ -43,9 +43,9 @@
         <p>Bộ test gồm <strong>135 ca</strong>: 95 ca ảnh (OCT 35, loét giác mạc 22, đáy mắt 25, thị trường Humphrey 13) và 40 ca text (30 trắc nghiệm, 10 tình huống lâm sàng). Ảnh được tải một lần, kiểm tra SHA-256 và đóng băng để mọi nhánh chạy trên đúng cùng một tập dữ liệu.</p>
         <p>Bản thảo v1 <strong>chưa qua phản biện độc lập</strong>. Con số trên quiz là kết quả của một lần chạy mỗi nhánh, không phải ước lượng hiệu năng lâm sàng.</p>
 
-        <h2>2. Tám nhánh AI</h2>
+        <h2>2. Chín nhánh AI</h2>
         <div class="table-scroll">
-          <table aria-label="Mô tả 8 nhánh AI">
+          <table aria-label="Mô tả 9 nhánh AI">
             <thead><tr><th>Nhánh</th><th>Mô hình / pipeline</th><th>Truy xuất</th><th>Số ca</th></tr></thead>
             <tbody>
               <tr><td><strong>A</strong></td><td>MedGemma 2 E4B zero-shot (4-bit, Ollama)</td><td>Không</td><td>135</td></tr>
@@ -56,10 +56,11 @@
               <tr><td><strong>D</strong></td><td>DeepSeek thuần</td><td>Không</td><td>135</td></tr>
               <tr><td><strong>E</strong></td><td>Gemini 4 Hydrogen High</td><td>Không</td><td>135</td></tr>
               <tr><td><strong>F</strong></td><td>Gemini 4 Neon High</td><td>Không</td><td>135</td></tr>
+              <tr><td><strong>G</strong></td><td>GPT-6.3 Astra</td><td>Không</td><td>135</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="small muted mt-8">Nhánh F ban đầu chỉ chạy 95 ca ảnh; đã chạy bổ sung 40 ca text ngày 11/12/2026 và nay đủ 135 ca (126/135).</p>
+        <p class="small muted mt-8">Nhánh F ban đầu chỉ chạy 95 ca ảnh; đã chạy bổ sung 40 ca text ngày 11/12/2026 và nay đủ 135 ca (126/135). Nhánh G (GPT-6.3 Astra) chạy bổ sung ngày 12–13/12/2026, đạt 133/135.</p>
 
         <h2>3. Cách chấm điểm</h2>
         <ul>
